@@ -114,6 +114,18 @@
       background: $alpha-gold-05
       color: $text-main
 
+/// reuse the article typography outside the modal without its nested scroll frame.
+.c-writeup-content
+  @extend .c-modal-body
+  flex: none
+  overflow: visible
+  max-width: 100%
+  padding: 0
+  margin: 0 0 3rem
+
+  p
+    max-width: 100%
+
 /// dictate the loading or error states within a modal.
 .c-modal-error
   @include d-flex(center, center)

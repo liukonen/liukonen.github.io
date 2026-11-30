@@ -14,6 +14,7 @@ const Archive = lazy(() => import('./pages/Archive'))
 const EraDetail = lazy(() => import('./pages/EraDetail'))
 const Era = lazy(() => import('./pages/Era'))
 const Articles = lazy(() => import('./pages/Articles'))
+const WriteupDetail = lazy(() => import('./pages/WriteupDetail'))
 const Showcase = lazy(() => import('./pages/showcase'))
 const CaseStudies = lazy(() => import('./pages/CaseStudies'))
 const ShowcaseDetail = lazy(() => import('./pages/ShowcaseDetail'))
@@ -40,6 +41,7 @@ export default function App() {
     if (path === 'OPEN_SOURCE_PROJECTS' && param) return <LabDetail id={param} />
     if (path === 'ERA' && param) return <EraDetail id={param} />
     if (path === 'CASE_STUDIES' && param) return <CaseStudy id={param} />
+    if (path === 'ARTICLES' && param) return <WriteupDetail id={param} />
     if (path === 'TECH_SHOWCASE' && param) {
       return <ShowcaseDetail id={param} /> 
     }

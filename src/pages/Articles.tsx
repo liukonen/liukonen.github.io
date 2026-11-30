@@ -3,8 +3,7 @@ import { fetchDevArticles, DevArticle } from '../services/devToService'
 import Breadcrumb from '../components/Breadcrumb'
 import FooterCounter from '../components/FooterCounter'
 import Header from '../components/Header'
-import LinkModal from '../components/LinkModal'
-import useIsMobile from '../services/isMobile'
+import { getWriteupSlug } from '../services/devToService'
 
 import ArrowRight from '~icons/bi/arrow-right'
 
@@ -12,10 +11,6 @@ import ArrowRight from '~icons/bi/arrow-right'
 export default function Articles() {
   const [articles, setArticles] = useState<DevArticle[]>([])
   const [loading, setLoading] = useState(true)
-  const [modalArticleId, setModalArticleId] = useState<number | null>(null)
-  const [modalTitle, setModalTitle] = useState<string>('')
-  const [modalUrl, setModalUrl] = useState<string>('')
-  const isMobile = useIsMobile()
 
   useEffect(() => {
     // 1000 is the max limit for a single page on the Dev.to API
@@ -25,15 +20,6 @@ export default function Articles() {
         setLoading(false)
       })
   }, [])
-
-  const handleArticleClick = (e: MouseEvent, article: DevArticle) => {
-    if (!isMobile) {
-      e.preventDefault()
-      setModalArticleId(article.id)
-      setModalTitle(article.title)
-      setModalUrl(article.url)
-    }
-  }
 
   return (
     <div>
@@ -48,10 +34,7 @@ export default function Articles() {
           {articles.map(article => (
             <a
               key={article.id}
-              href={article.url}
-              target={isMobile ? "_blank" : undefined}
-              rel={isMobile ? "noopener noreferrer" : undefined}
-              onClick={(e) => handleArticleClick(e as any, article)}
+              href={`#/writeups/${getWriteupSlug(article)}`}
               className="c-art-row"
             >
               <div className="home-article-entry">
@@ -69,7 +52,7 @@ export default function Articles() {
                     {new Date(article.published_at).toLocaleDateString('en-US', { month: 'short', day: '2-digit', year: '2-digit' })}
                   </time>
                   <span>{article.reading_time_minutes} min read</span>
-                  <span className="home-preview-label">Preview <ArrowRight aria-hidden="true" /></span>
+                  <span className="home-preview-label">Read writeup <ArrowRight aria-hidden="true" /></span>
                 </div>
               </div>
             </a>
@@ -78,11 +61,6 @@ export default function Articles() {
 
       )}
       {!loading && <FooterCounter count={articles.length} />}
-
-      <LinkModal articleId={modalArticleId || undefined} onClose={() => {
-        setModalArticleId(null)
-        setModalUrl('')
-      }} title={modalTitle} url={modalUrl} />
     </div>
   )
 }

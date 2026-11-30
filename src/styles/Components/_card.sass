@@ -43,6 +43,99 @@
   > .tag-wrapper
     margin-top: $m3
 
+.c-archive-timeline
+  position: relative
+  display: grid
+  gap: 0.75rem
+  padding-left: 1.5rem
+  margin-bottom: 2rem
+
+  &::before
+    content: ""
+    position: absolute
+    top: 0.75rem
+    bottom: 0.75rem
+    left: 0.4375rem
+    width: 1px
+    background: linear-gradient(to bottom, transparent, $alpha-gold-40 5%, $alpha-gold-40 95%, transparent)
+
+.c-archive-entry
+  position: relative
+  display: grid
+  grid-template-columns: 5.25rem minmax(0, 1fr) auto
+  align-items: center
+  gap: 1.25rem
+  min-height: 5.25rem
+  padding: 0.9rem 1.25rem
+  border: 1px solid $alpha-gold-30
+  border-radius: 8px
+  background: $bg-surface
+  color: $text-main
+  text-decoration: none
+  transition: transform $transition-hover-lift, border-color $transition-primary, background-color $transition-primary
+
+  &:hover, &:focus-visible
+    transform: translateY(-2px)
+    border-color: $alpha-gold-40
+    background: #1d1e20
+
+  .c-archive-marker
+    position: absolute
+    top: 50%
+    left: -1.375rem
+    width: 0.7rem
+    height: 0.7rem
+    transform: translateY(-50%)
+    border: 2px solid $gold-accent
+    border-radius: 50%
+    background: $bg-deep
+    box-shadow: 0 0 0 4px $bg-deep
+
+  .c-archive-year
+    color: $gold-accent
+    font-family: $font-mono
+    font-size: 0.8rem
+    font-weight: $fw600
+    font-variant-numeric: tabular-nums
+
+  .c-archive-copy
+    min-width: 0
+
+  .f-meta-xs
+    display: block
+    color: $text-tertiary
+    font-family: $font-mono
+    font-size: 0.65rem
+    line-height: 1.3
+
+  h2
+    margin: 0.2rem 0
+    color: $text-main
+    font-size: 1rem
+    line-height: 1.35
+
+  p
+    margin: 0
+    color: $text-muted
+    font-size: 0.85rem
+    line-height: 1.45
+
+  .c-archive-open
+    width: 1rem
+    height: 1rem
+    color: $text-tertiary
+    transition: color $transition-primary, transform $transition-primary
+
+  &:hover .c-archive-open,
+  &:focus-visible .c-archive-open
+    transform: translate(2px, -2px)
+    color: $gold-accent
+
+  @media (max-width: 560px)
+    grid-template-columns: 3.5rem minmax(0, 1fr) auto
+    gap: 0.75rem
+    padding: 0.8rem 0.9rem
+
 .c-career-card-heading
   display: flex
   flex-wrap: wrap

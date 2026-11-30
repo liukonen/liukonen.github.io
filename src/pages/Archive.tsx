@@ -21,24 +21,25 @@ export default function Labs() {
         <p>All links open in a new tab.</p>
       </div>
 
-      {/* The Full Bento Grid */}
-      <section className="l-grid-2">
-     
-      {labEntries.map(([id, project]) => (
-         <a key={id} href={'https://liukonen.github.io/archive/' + project.id + '/'} target='_blank' rel="noopener noreferrer" className={"no-decor"}>
-        <div className="card l-archive c-page-card">
-          <div className={"archive-header"}>
-            <span className={"f-meta-xs"}>
-              // {project.id.toUpperCase()}
-            </span>
-          </div>
-          <h4 class="c-link-interactive"><BoxArrowUpRight /> {project.title}</h4>
-          <p className="clr-muted">
-            {project.description}
-          </p>
-        </div>
-        </a>
-      ))}
+      <section className="c-archive-timeline" aria-label="Website history">
+        {labEntries.map(([id, project]) => (
+          <a
+            key={id}
+            href={'https://liukonen.github.io/archive/' + project.id + '/'}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="c-archive-entry no-decor"
+          >
+            <span className="c-archive-marker" aria-hidden="true" />
+            <time className="c-archive-year" dateTime={project.year}>{project.year}</time>
+            <div className="c-archive-copy">
+              <span className="f-meta-xs">// {project.id.toUpperCase()}</span>
+              <h2>{project.title}</h2>
+              <p>{project.description}</p>
+            </div>
+            <BoxArrowUpRight className="c-archive-open" aria-hidden="true" />
+          </a>
+        ))}
       </section>
       <FooterCounter count={labEntries.length} />
     </div>
