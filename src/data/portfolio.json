@@ -620,12 +620,12 @@
   ],
   "sidebar": [
     {
-      "label": "Showcase",
-      "path": "#/TECH_SHOWCASE"
-    },
-    {
       "label": "Case Studies",
       "path": "#/CASE_STUDIES"
+    },
+    {
+      "label": "Showcase",
+      "path": "#/TECH_SHOWCASE"
     },
     {
       "label": "Writeups",

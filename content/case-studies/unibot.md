@@ -2,6 +2,7 @@
 title: Headless Commerce Orchestration
 role: Systems Architect / Middleware Lead
 impact: Eliminated the need for a dedicated app by shifting to ambient, multi-channel commerce
+diagramTitle: Multi-channel message and intent lifecycle
 tech: MS Bot Framework, LUIS, Middleware Orchestration, Redis, Node.js/.net
 glossary:
   DTO: A structured package of data. Like a labeled box instead of a pile of loose items.
@@ -16,8 +17,6 @@ glossary:
   CI/CD: Automated pipelines to build, test, and deploy software quickly.
   Correlation ID: A tracking number for a request as it moves through the system.
 ---
-
-# Headless Multi-Channel Orchestration
 
 ## The Catalyst: The Smell of the App Store
 

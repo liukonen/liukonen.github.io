@@ -5,6 +5,7 @@ import { requestHomeSection } from '../services/homeNavigation'
 
 const homeSectionByPath: Record<string, string> = {
   '': 'about',
+  CASE_STUDIES: 'case-studies',
   TECH_SHOWCASE: 'showcase',
   ARTICLES: 'writeups',
   OPEN_SOURCE_PROJECTS: 'featured-labs',
@@ -30,6 +31,7 @@ export default function SidebarLinks({ currentRoute }: Readonly<{currentRoute: s
 
     const sections = [
       { id: 'about', path: '' },
+      { id: 'case-studies', path: 'CASE_STUDIES' },
       { id: 'showcase', path: 'TECH_SHOWCASE' },
       { id: 'writeups', path: 'ARTICLES' },
       { id: 'featured-labs', path: 'OPEN_SOURCE_PROJECTS' },

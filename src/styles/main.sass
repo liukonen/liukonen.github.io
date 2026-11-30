@@ -167,6 +167,207 @@ header
 .home-tag-key-label
   font-family: $font-mono
 
+.home-featured-case-study
+  padding-block: fluid(32, 56)
+  border-top: 1px solid $alpha-gold-30
+
+.home-featured-study-card
+  position: relative
+  isolation: isolate
+  overflow: hidden
+  display: grid
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr)
+  align-items: center
+  gap: clamp(1rem, 3vw, 2rem)
+  padding: clamp(1rem, 2.5vw, 1.5rem)
+  border: 1px solid $alpha-gold-30
+  border-radius: 8px
+  background: $bg-surface
+  color: inherit
+  text-decoration: none
+  transition: border-color $transition-primary, background-color $transition-primary, transform $transition-hover-lift
+  &::before
+    content: ''
+    position: absolute
+    right: -40px
+    bottom: -40px
+    width: 200px
+    height: 200px
+    background-color: color-mix($gold-accent, white 10%)
+    opacity: 0.035
+    pointer-events: none
+    mask: url('/card-pattern.svg') center / cover no-repeat
+    transition: opacity 0.4s ease, transform 0.4s ease
+  &:hover, &:focus-visible
+    border-color: $alpha-gold-40
+    background: #1d1e20
+    transform: translateY(-2px)
+    &::before
+      opacity: 0.1
+      transform: scale(1.1)
+
+.home-featured-study-copy
+  .home-featured-study-role
+    margin: 0 0 0.4rem
+    color: $gold-accent
+    font-family: $font-mono
+    font-size: 0.7rem
+    letter-spacing: 0.04em
+  h3
+    color: $text-main
+    font-size: clamp(1.2rem, 2.2vw, 1.65rem)
+    line-height: 1.3
+  .home-featured-study-summary
+    margin: 0.7rem 0
+    color: $text-muted
+    font-size: 0.9rem
+    line-height: 1.65
+  .tag-wrapper
+    margin-top: 0.75rem
+
+.home-featured-study-outcome
+  margin-top: 1rem
+  padding-left: 0.75rem
+  border-left: 2px solid $alpha-gold-40
+  > span
+    color: $gold-accent
+    font-family: $font-mono
+    font-size: 0.65rem
+    letter-spacing: 0.06em
+    text-transform: uppercase
+  p
+    margin: 0.25rem 0 0
+    color: $text-main
+    font-size: 0.85rem
+    line-height: 1.55
+
+.home-featured-study-diagram
+  overflow: hidden
+  margin: 0
+  border: 1px solid $alpha-text-main-10
+  border-radius: 6px
+  background: $bg-darker
+  picture
+    display: block
+  img
+    display: block
+    width: 100%
+    height: auto
+  figcaption
+    padding: 0.55rem 0.75rem
+    border-top: 1px solid $alpha-text-main-10
+    color: $text-tertiary
+    font-family: $font-mono
+    font-size: 0.65rem
+    line-height: 1.45
+
+.case-studies-page > header
+  margin-bottom: 1.5rem
+
+.c-page-case-study-card
+  position: relative
+  isolation: isolate
+  overflow: hidden
+  display: grid
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr)
+  align-items: center
+  gap: clamp(1rem, 2.5vw, 1.5rem)
+  &::before
+    content: ''
+    position: absolute
+    right: -40px
+    bottom: -40px
+    width: 200px
+    height: 200px
+    background-color: color-mix($gold-accent, white 10%)
+    opacity: 0.035
+    pointer-events: none
+    mask: url('/card-pattern.svg') center / cover no-repeat
+    transition: opacity 0.4s ease, transform 0.4s ease
+  &:hover::before, &:focus-visible::before
+    opacity: 0.1
+    transform: scale(1.1)
+  .c-page-case-study-diagram
+    min-width: 0
+    overflow: hidden
+    margin: 0
+    border: 1px solid $alpha-text-main-10
+    border-radius: 6px
+    background: $bg-darker
+    picture
+      display: block
+    img
+      display: block
+      width: 100%
+      height: clamp(150px, 18vw, 220px)
+      object-fit: contain
+    figcaption
+      padding: 0.5rem 0.65rem
+      border-top: 1px solid $alpha-text-main-10
+      color: $text-tertiary
+      font-family: $font-mono
+      font-size: 0.65rem
+      line-height: 1.4
+  .c-page-case-study-copy
+    min-width: 0
+  .c-page-case-study-title
+    margin: 0
+    color: $text-main
+    font-size: clamp(1.15rem, 1.8vw, 1.5rem)
+    line-height: 1.3
+  .c-page-case-study-role
+    margin: 0.35rem 0 0
+    color: $text-tertiary
+    font-size: 0.8rem
+    line-height: 1.45
+  .c-page-case-study-taxonomy
+    display: grid
+    gap: 0.45rem
+    margin-top: 1rem
+  .c-page-case-study-taxonomy-row
+    display: grid
+    grid-template-columns: 6.5rem minmax(0, 1fr)
+    align-items: baseline
+    gap: 0.5rem
+  .c-page-case-study-taxonomy-label
+    color: $text-tertiary
+    font-family: $font-mono
+    font-size: 0.62rem
+    letter-spacing: 0.05em
+    text-transform: uppercase
+  .c-page-case-study-topic-list
+    display: flex
+    flex-wrap: wrap
+    gap: 0.2rem 0
+    margin: 0
+    padding: 0
+    list-style: none
+    font-size: 0.72rem
+    line-height: 1.5
+    li + li::before
+      content: '·'
+      margin: 0 0.4rem
+      color: $text-tertiary
+  .c-page-case-study-topic-list--technology
+    color: $gold-hover
+  .c-page-case-study-topic-list--concepts
+    color: $text-muted
+  .c-page-showcase-outcome
+    margin-top: 1rem
+    padding-left: 0.75rem
+    border-left: 2px solid $alpha-gold-30
+    p
+      margin-bottom: 0
+
+@media (max-width: 760px)
+  .home-featured-study-card, .c-page-case-study-card
+    grid-template-columns: 1fr
+  .home-featured-study-diagram
+    grid-row: 1
+  .c-page-case-study-card .c-page-case-study-diagram img
+    height: auto
+    max-height: 240px
+
 .home-content > .l-showcase-grid
   margin-bottom: 0
   padding-block: fluid(32, 56)

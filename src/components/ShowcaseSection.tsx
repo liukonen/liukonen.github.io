@@ -10,7 +10,10 @@ export default function ShowcaseSection() {
         <span className="home-section-meta">Production outcomes</span>
       </div>
       <div className="home-showcase-list">
-        {Object.entries(showcaseData).slice(0, 3).map(([title, item]) => (
+        {Object.entries(showcaseData)
+          .filter(([, item]) => item.id !== 'SearchFacade')
+          .slice(0, 2)
+          .map(([title, item]) => (
           <a key={item.id} href={`#/TECH_SHOWCASE/${item.id}`} className="home-showcase-card f-no-decor">
             <div className="home-showcase-stack">
               <h3>{title}</h3>

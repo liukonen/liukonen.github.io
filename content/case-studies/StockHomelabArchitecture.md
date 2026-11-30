@@ -2,6 +2,7 @@
 title: Event-Driven Stock Intelligence Platform (Homelab to Cloud)
 role: Full-stack architecture / DevOps / messaging backbone / observability / end-to-end
 impact: Automated stock analysis, alerts, and reporting with low-latency pipelines and zero-trust security, eliminating manual tracking
+diagramTitle: Stock-data requests through Redis and NATS
 tech: Go, Bun, .NET, NATS, Protobuf, GitLab CI/CD, Ansible, Grafana, Gotify, Cloudflare Tunnel, Oracle Cloud, Alpine/Distroless Containers
 glossary:
     Orchestrator: The central manager that coordinates everything.
@@ -15,8 +16,6 @@ glossary:
     Observability: Seeing what your system is doing internally.
     Angular Service: A reusable piece of logic shared across your app—like a utility worker behind the scenes.
 ---
-# Event-Driven Stock Intelligence Platform (Homelab to Cloud)
-
 ## The Catalyst
 
 This didn’t start as architecture.

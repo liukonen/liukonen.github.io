@@ -16,6 +16,33 @@ export default async function processMarkdownFile({
     fs.readFileSync(srcPath, "utf8")
   )
 
+  const diagrams = []
+
+  if (type === "studies") {
+    const sections = [
+      ...content.matchAll(
+        /(?:^|\r?\n)(?:-{5,}[ \t]*\r?\n+)?## The Mermaid Logic[^\r\n]*\r?\n[\s\S]*?```mermaid([\s\S]*?)```/g
+      )
+    ]
+
+    for (const section of sections) {
+      const code = section[1].trim()
+      const { animatedSvgName, animatedSvgPath, svgName } =
+        await renderMermaid(code, id, dirs[type].dest, cache)
+      const diagramName =
+        animatedSvgName && fs.existsSync(animatedSvgPath)
+          ? animatedSvgName
+          : svgName
+
+      diagrams.push({
+        title: data.diagramtitle || "System architecture",
+        src: `.${relpaths[type]}/${svgName}`,
+        animatedSrc: `.${relpaths[type]}/${diagramName}`
+      })
+      content = content.replace(section[0], "\n")
+    }
+  }
+
   // Mermaid blocks
   const matches = [...content.matchAll(/```mermaid([\s\S]*?)```/g)]
   for (const m of matches) {
@@ -58,6 +85,7 @@ export default async function processMarkdownFile({
   const output = {
     ...data,
     content: enrichedHtml,
+    ...(diagrams.length > 0 && { diagrams }),
     ...(type === "showcase" && { hasCaseStudy }),
     id
   }

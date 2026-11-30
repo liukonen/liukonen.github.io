@@ -2,6 +2,7 @@
 title: ReviewMind -  Mining Meaning from Customer Chaos
 role: Lead Solutions Architect /  Technical Lead
 impact: Unlocked previously unusable customer data and transformed it into actionable product intelligence.
+diagramTitle: Review ingestion, sentiment analysis, and semantic search
 tech: DotNet, Docker, SqlLite, Unstructured Data Processing, NLP (Sentiment Analysis, Keyword Extraction), Semantic Search
 glossary:
   Feature Flag: A digital light switch that lets us turn new features on or off without rewriting the code.
@@ -17,10 +18,6 @@ glossary:
   Keyword Extraction: Pulling out important words from text. Like highlighting the key points in a paragraph.
   Loose Coupling: Designing systems so parts don’t depend heavily on each other. Like LEGO blocks—you can swap pieces without breaking the whole thing.
 ---
-
-
-# ReviewMind -  Mining Meaning from Customer Chaos
-
 ## The Catalyst
 
 The system wasn’t broken.

@@ -1,6 +1,7 @@
 import fs from "node:fs"
 
-export default async function buildManifest(showcaseItems) {
+export default async function buildManifest(showcaseItems, caseStudies = []) {
+  const studiesById = new Map(caseStudies.map(study => [study.id, study]))
   const manifest = Object.fromEntries(
     showcaseItems
       .map(item => [
@@ -12,7 +13,10 @@ export default async function buildManifest(showcaseItems) {
           concepts: item.concepts ? item.concepts.split(",").map(t => t.trim()) : [],
           role: item.role || "",
           impact: item.impact || "",
-          hasCaseStudy: item.hasCaseStudy
+          hasCaseStudy: item.hasCaseStudy,
+          ...(studiesById.get(item.id)?.diagrams && {
+            diagrams: studiesById.get(item.id).diagrams
+          })
         }
       ])
       .sort(([, a], [, b]) => a.weight - b.weight)

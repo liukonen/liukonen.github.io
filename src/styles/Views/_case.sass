@@ -8,79 +8,195 @@
 
 /// a specialzied surface for Case Studies and Showcases (full techincal writeups)
 .case-study-view, .showcase-view
-  max-width: 900px
+  max-width: 980px
   margin: 0 auto
-  padding: 2rem
-  line-height: 1.6
+  padding: clamp(1rem, 3vw, 2rem)
+  line-height: 1.75
   color: $text-muted
   /// lay out the headers for case studies and showcases.
   .study-header, .showcase-header
-    border-bottom: 1px solid $border-dark
-    margin-bottom: 2.5rem
-    padding-bottom: 1.6rem
+    margin-bottom: 1.5rem
+    padding-bottom: 1.25rem
+    border-bottom: 1px solid $alpha-gold-30
     h1
-      font-family: $font-mono
+      max-width: 24ch
+      margin: 1rem 0 1.25rem
+      color: $text-main
+      font-family: $font-main
+      font-size: clamp(2rem, 4vw, 3rem)
+      font-weight: $fw600
+      line-height: 1.12
+      letter-spacing: -0.035em
+  .study-impact
+    display: grid
+    grid-template-columns: 5.5rem minmax(0, 1fr)
+    align-items: start
+    gap: 0.75rem
+    max-width: 78ch
+    padding: 0.9rem 1rem
+    border-left: 2px solid $gold-accent
+    background: rgba($gold-accent, 0.055)
+    span
+      padding-top: 0.15rem
       color: $gold-accent
-      font-size: 2.5rem
-      padding-bottom: 1.6rem
+      font-family: $font-mono
+      font-size: 0.7rem
+      font-weight: $fw600
+      letter-spacing: 0.05em
+      text-transform: uppercase
+    p
+      margin: 0
+      color: $text-main
+      line-height: 1.55
   /// format technical specifications, constraints, and their containing body block.
   .tech-specs
     display: grid
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))
     gap: fluid(16, 24)
-    background: rgba(255, 215, 0, 0.03)
-    border: 1px solid $border-dark
+    background: $bg-surface
+    border: 1px solid $alpha-gold-30
     padding: fluid(16, 24)
-    margin-bottom: fluid(24, 48)
-    border-radius: 4px
+    margin-bottom: 1.25rem
+    border-radius: 8px
     /// format technical specifications, constraints, and their containing body block.
     .spec
       font-size: 0.9rem
+      line-height: 1.55
       strong
         color: $gold-accent
         display: block
         font-size: 0.75rem
-        letter-spacing: 1px
+        letter-spacing: 0.06em
         margin-bottom: 0.25rem
         font-family: $font-mono
+        text-transform: uppercase
+      span
+        color: $text-muted
+  .study-diagrams
+    margin: 0 0 2.5rem
+  .study-diagram
+    overflow: hidden
+    margin: 0
+    border: 1px solid $alpha-gold-30
+    border-radius: 8px
+    background: $bg-surface
+    figcaption
+      padding: 0.85rem 1rem 0
+      color: $text-main
+      font-size: 0.9rem
+      font-weight: $fw600
+    img
+      display: block
+      width: 100%
+      height: auto
+  .study-diagram-open
+    display: block
+    width: 100%
+    padding: 0.75rem 1rem 1rem
+    border: 0
+    background: transparent
+    cursor: zoom-in
+    img
+      border: 0
+      margin: 0
+      padding: 0
+      background: transparent
   /// format technical specifications, constraints, and their containing body block.
   .technical-body
+    max-width: 76ch
+    margin-inline: auto
+    h1
+      display: none
     h2
       font-size: fluid(22, 26)
       border-left: 3px solid $gold-accent
-      padding-left: 1rem
-      margin: 3rem 0 fluid(22, 26)
+      padding-left: 0.85rem
+      margin: 2.75rem 0 1.25rem
       color: $text-main
-      text-transform: uppercase
-      letter-spacing: 1px
+      font-weight: $fw600
+      line-height: 1.3
+      letter-spacing: -0.015em
+      text-transform: none
+    h3
+      margin: 2rem 0 0.75rem
+      color: $text-main
+      font-size: 1.15rem
+      font-weight: $fw600
+      line-height: 1.4
     p
-      margin-bottom: 1.6rem
+      margin-bottom: 1.15rem
       color: $text-muted
+      max-width: 76ch
     ul, ol
-      margin-bottom: 2rem
-      padding-left: 1.6rem
+      margin: 0.75rem 0 1.5rem
+      padding-left: 1.4rem
       li
-        margin-bottom: 0.75rem
+        margin-bottom: 0.45rem
+        padding-left: 0.2rem
         &::marker
           color: $gold-accent
+    :not(pre) > code
+      padding: 0.1em 0.35em
+      border: 1px solid $alpha-text-main-10
+      border-radius: 4px
+      background: $bg-surface
+      color: $gold-accent
+      font-family: $font-mono
+      font-size: 0.88em
+    pre
+      overflow-x: auto
+      margin: 1rem 0 1.5rem
+      padding: 1rem 1.15rem
+      border: 1px solid $alpha-text-main-10
+      border-radius: 8px
+      background: $bg-surface
+      line-height: 1.6
+      code
+        font-family: $font-mono
+        font-size: 0.85rem
     img
       display: block
       max-width: 100%
       height: auto
-      margin: 3rem auto
+      margin: 2rem auto
       border: 1px solid $border-dark
-      padding: 1rem
+      padding: 0.75rem
       background: $bg-darker
     hr
       border: 0
-      border-top: 1px solid $border-dark
-      margin: 4rem 0
+      border-top: 1px solid $alpha-text-main-10
+      margin: 2.5rem 0
     blockquote
-      border-left: 2px solid $border-dark
-      margin: 2rem 0
-      padding: 1rem 2rem
+      border-left: 2px solid $alpha-gold-40
+      margin: 1.5rem 0
+      padding: 0.25rem 1.25rem
       font-style: italic
       color: $text-muted
+      p:last-child
+        margin-bottom: 0
+    a
+      color: $gold-accent
+      text-underline-offset: 0.2em
+
+.case-study-status
+  max-width: 76ch
+  margin: 2rem auto
+  color: $text-tertiary
+  font-family: $font-mono
+  font-size: 0.85rem
+
+.study-footer
+  margin-top: 3rem
+  padding-top: 1rem
+  border-top: 1px solid $alpha-gold-20
+
+@media (max-width: 640px)
+  .case-study-view
+    .study-impact
+      grid-template-columns: 1fr
+      gap: 0.25rem
+    .study-diagram-open
+      padding: 0.5rem
 
 .c-writeup-toolbar
   display: flex

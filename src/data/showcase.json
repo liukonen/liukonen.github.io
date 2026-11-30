@@ -14,7 +14,14 @@
     ],
     "role": "Senior Software Engineer / Solutions Architect",
     "impact": "Cut delivery time by over 50% while eliminating rollout risk through instant, feature-flagged provider switching.",
-    "hasCaseStudy": true
+    "hasCaseStudy": true,
+    "diagrams": [
+      {
+        "title": "Regional search-provider routing with feature flags",
+        "src": "./case-studies/SearchFacade-ff1f50ce.svg",
+        "animatedSrc": "./case-studies/SearchFacade-ff1f50ce-animated.svg"
+      }
+    ]
   },
   "Headless Commerce Orchestration": {
     "id": "unibot",
@@ -31,7 +38,14 @@
     ],
     "role": "Systems Architect / Middleware Lead",
     "impact": "Eliminated the need for a dedicated app by shifting to ambient, multichannel commerce.",
-    "hasCaseStudy": true
+    "hasCaseStudy": true,
+    "diagrams": [
+      {
+        "title": "Multi-channel message and intent lifecycle",
+        "src": "./case-studies/unibot-4e42f5bf.svg",
+        "animatedSrc": "./case-studies/unibot-4e42f5bf-animated.svg"
+      }
+    ]
   },
   "Event-Driven Stock Intelligence Platform (Homelab to Cloud)": {
     "id": "StockHomelabArchitecture",
@@ -56,7 +70,14 @@
     ],
     "role": "Full-stack architecture / DevOps / messaging backbone / observability / end-to-end",
     "impact": "Automated stock analysis, alerts, and reporting with low-latency pipelines and zero-trust security, eliminating manual tracking.",
-    "hasCaseStudy": true
+    "hasCaseStudy": true,
+    "diagrams": [
+      {
+        "title": "Stock-data requests through Redis and NATS",
+        "src": "./case-studies/StockHomelabArchitecture-f34ecf90.svg",
+        "animatedSrc": "./case-studies/StockHomelabArchitecture-f34ecf90-animated.svg"
+      }
+    ]
   },
   "ReviewMind — Mining Meaning from Customer Chaos": {
     "id": "reviewMind",
@@ -73,6 +94,13 @@
     ],
     "role": "Lead Solutions Architect / Technical Lead",
     "impact": "Unlocked previously unusable customer data and transformed it into actionable product intelligence.",
-    "hasCaseStudy": true
+    "hasCaseStudy": true,
+    "diagrams": [
+      {
+        "title": "Review ingestion, sentiment analysis, and semantic search",
+        "src": "./case-studies/reviewMind-a5963e54.svg",
+        "animatedSrc": "./case-studies/reviewMind-a5963e54-animated.svg"
+      }
+    ]
   }
 }
