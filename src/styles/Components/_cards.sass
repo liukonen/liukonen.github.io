@@ -123,6 +123,59 @@ button.c-hud-status
 .c-link-interactive
   @include interactive-link-base()
 
+/// sweep a subtle reflective highlight across in-site navigation surfaces.
+a.home-showcase-card,
+a.c-art-row,
+a.card[href^="#"],
+a.comp-card[href^="#"],
+a.c-page-card,
+a.c-archive-entry,
+a.c-page-action,
+button.c-page-action,
+a.c-more-link[href^="#"],
+a.c-archive-link[href^="#"]
+  position: relative
+  isolation: isolate
+  --sheen-duration: 0.682s
+
+  &::after
+    content: ""
+    position: absolute
+    inset: 0
+    border-radius: inherit
+    background: linear-gradient(115deg, #0000 40%, #ffffff40 50%, #0000 60%) 0 0 / 200% 100% no-repeat
+    opacity: 0
+    pointer-events: none
+    mix-blend-mode: screen
+    z-index: 3
+
+  @media (prefers-reduced-motion: no-preference)
+    &:hover::after,
+    &:focus-visible::after
+      animation: internal-link-sheen var(--sheen-duration) cubic-bezier(0.16, 0.5, 0.4, 0.8)
+
+a.home-showcase-card,
+a.card[href^="#"],
+a.comp-card[href^="#"],
+a.c-page-card,
+a.c-archive-entry,
+a.c-page-action,
+button.c-page-action,
+a.c-more-link[href^="#"]
+  --sheen-duration: 0.682s
+
+@keyframes internal-link-sheen
+  0%
+    opacity: 0
+    background-position: 100% center
+  12%
+    opacity: 1
+  78%
+    opacity: 0.8
+  100%
+    opacity: 0
+    background-position: 0% center
+
 
 /// align multiple `.c-meta-item` elements horizontally.
 .c-meta-strip

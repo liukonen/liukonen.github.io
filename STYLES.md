@@ -4,26 +4,26 @@
 
 | Class Path | Description | Files Using Tag |
 | :--- | :--- | :--- |
-| `.art-card` | Article Card that supports data in corner | Articles.tsx |
-| `.art-card .date` | Article Date Format on bottom left | Articles.tsx |
+| `.art-card` | Article Card that supports data in corner | None |
+| `.art-card .date` | Article Date Format on bottom left | None |
 | `.bento` | Standard Bento box section layout. | LeadershipSection.tsx, ShowcaseDetail.tsx |
 | `.bento-showcase-section` | A specialized surface for Benta Showcase items | ShowcaseDetail.tsx |
 | `.c-career-card-heading` | *No description provided.* | CompanyCard.tsx |
 | `.c-career-card-heading .c-career-company` | *No description provided.* | CompanyCard.tsx |
 | `.c-career-page-heading` | *No description provided.* | Era.tsx |
-| `.card` | Standard card for general content | Archive.tsx, CareerSection.tsx, CaseStudies.tsx, LeadershipSection.tsx, OpenSourceProjects.tsx, OpenSourceSection.tsx, showcase.tsx |
+| `.card` | Standard card for general content | Archive.tsx, CareerSection.tsx, LeadershipSection.tsx, OpenSourceSection.tsx |
 | `.comp-card` | Company Card that has second row of content | CompanyCard.tsx |
 
 ## _cards.sass
 
 | Class Path | Description | Files Using Tag |
 | :--- | :--- | :--- |
-| `.c-art-row` | horizontal layout container specifically for article lists. | ArticlesSection.tsx |
+| `.c-art-row` | horizontal layout container specifically for article lists. | Articles.tsx, ArticlesSection.tsx |
 | `.c-blueprint-sidebar` | apply a technical/blueprint aesthetic to the showcase sidebar. | ShowcaseDetail.tsx |
 | `.c-breadcrumb` | render breadcrumb navigation paths. | Breadcrumb.tsx, showcase1.tsx |
 | `.c-breadcrumb .sep` | Breadcrumb Seperator | Breadcrumb.tsx, showcase1.tsx |
 | `.c-hud-status` | render a heads-up display status indicator in the sidebar. | Sidebar.tsx |
-| `.c-link-interactive` | apply standard interactive link behavior with animations. | Archive.tsx, CaseStudies.tsx, CompanyCard.tsx, LeadershipSection.tsx, OpenSourceProjects.tsx, showcase.tsx |
+| `.c-link-interactive` | apply standard interactive link behavior with animations. | Archive.tsx, CompanyCard.tsx, LeadershipSection.tsx |
 | `.c-meta-strip` | align multiple `.c-meta-item` elements horizontally. | EraDetail.tsx |
 | `.c-meta-strip .c-meta-item` | format individual pieces of metadata. | EraDetail.tsx |
 | `.tooltip-trigger` | attach hover interactions for glossary tooltips. | None |
@@ -62,7 +62,7 @@
 | `.mt-5px` | apply exact pixel-based margin-top values. | None |
 | `.mt-60px` | apply exact pixel-based margin-top values. | LabDetail.tsx |
 | `.mt-8px` | apply exact pixel-based margin-top values. | OpenSourceProjects.tsx |
-| `.no-decor` | strip standard element decorations. | Archive.tsx, Articles.tsx, CompanyCard.tsx |
+| `.no-decor` | strip standard element decorations. | Archive.tsx, CompanyCard.tsx |
 | `.pd-2rm` | apply a 2rem padding utility. | LinkModal.tsx |
 | `.row-align-top` | force flex rows to align top and justify space-between. | OpenSourceProjects.tsx |
 | `.row-justify-sb` | force flex rows to align top and justify space-between. | OpenSourceProjects.tsx |
@@ -158,8 +158,8 @@
 | :--- | :--- | :--- |
 | `.tag` | shared tag control style. | Articles.tsx, ArticlesSection.tsx, Home.tsx, Tags.tsx, UptimeModal.tsx |
 | `.tag-wrapper` | a container for tags | LabDetail.tsx, Tags.tsx |
-| `.tag.c-topic-tag` | *No description provided.* | ArticlesSection.tsx, Home.tsx, Tags.tsx |
-| `.tag.c-topic-tag.c-topic-tag--concept` | *No description provided.* | Home.tsx, Tags.tsx |
+| `.tag.c-topic-tag` | *No description provided.* | Articles.tsx, ArticlesSection.tsx, Home.tsx, Tags.tsx |
+| `.tag.c-topic-tag.c-topic-tag--concept` | *No description provided.* | Articles.tsx, ArticlesSection.tsx, Home.tsx, Tags.tsx |
 
 ## _case.sass
 
@@ -178,11 +178,11 @@
 | `.c-prose-container` | constrain and format long-form markdown/text content. | LabDetail.tsx |
 | `.f-breadcrumb-active` | style the text of the currently active breadcrumb. | Breadcrumb.tsx |
 | `.f-clr-accent` | apply the primary accent color to text. | EraDetail.tsx |
-| `.f-clr-main` | apply the primary text color. | CaseStudies.tsx, showcase.tsx |
-| `.f-clr-muted` | apply a muted or secondary color to text. | showcase.tsx |
+| `.f-clr-main` | apply the primary text color. | None |
+| `.f-clr-muted` | apply a muted or secondary color to text. | None |
 | `.f-font-mono` | force a monospaced font family for technical data or labels. | LinkModal.tsx, UptimeModal.tsx |
 | `.f-gold-bullet` | render list items with a custom gold bullet point. | LeadershipSection.tsx, ShowcaseDetail.tsx |
-| `.f-hd-md` | apply medium and extra-small font sizes for headings. | CaseStudies.tsx, showcase.tsx |
+| `.f-hd-md` | apply medium and extra-small font sizes for headings. | None |
 | `.f-hd-xs` | apply medium and extra-small font sizes for headings. | None |
 | `.f-label-mono` | force a monospaced font family for technical data or labels. | EraDetail.tsx, LeadershipSection.tsx |
 | `.f-md-meta` | apply font sizing specifically optimized for metadata. | LinkModal.tsx, UptimeModal.tsx |
@@ -199,9 +199,9 @@
 
 | Class Path | Description | Files Using Tag |
 | :--- | :--- | :--- |
-| `.l-archive` | dictate the overall layout for the archive view. | Archive.tsx, CaseStudies.tsx |
+| `.l-archive` | dictate the overall layout for the archive view. | Archive.tsx |
 | `.l-archive .archive-header` | format the top header of the archive page. | Archive.tsx |
-| `.l-art-grid` | apply a CSS grid specifically optimized for article cards. | Articles.tsx |
+| `.l-art-grid` | apply a CSS grid specifically optimized for article cards. | None |
 | `.l-default-margin` | enforce a standard margin constraint across the page. | Archive.tsx |
 | `.l-description-container` | constrain description blocks within detail views. | EraDetail.tsx |
 | `.l-desktop-viewport` | limit or optimize layout specifically for desktop screens. | LeadershipSection.tsx |
@@ -214,14 +214,14 @@
 | `.l-era-header .brand-box .external-link` | style links that leave the site. | EraDetail.tsx |
 | `.l-expansion-viewport` | handle the layout for expandable drawer components. | LeadershipSection.tsx |
 | `.l-expansion-viewport.is-open` | trigger the expanded state and associated animations. | LeadershipSection.tsx |
-| `.l-grid-2` | generate 2-column and 3-column CSS grid layouts. | Archive.tsx, Articles.tsx, LeadershipSection.tsx, OpenSourceProjects.tsx, OpenSourceSection.tsx, ShowcaseDetail.tsx |
+| `.l-grid-2` | generate 2-column and 3-column CSS grid layouts. | Archive.tsx, LeadershipSection.tsx, OpenSourceSection.tsx, ShowcaseDetail.tsx |
 | `.l-grid-3` | generate 2-column and 3-column CSS grid layouts. | LeadershipSection.tsx |
 | `.l-grid-3 .l-grid-3.leadership-controls` | handle the specific layout requirements for the leadership view. | LeadershipSection.tsx |
 | `.l-hero-intro` | structure the primary introduction/hero section. | Sidebar.tsx |
 | `.l-leadership-node` | handle layout for specific leadership tree or chart nodes. | LeadershipSection.tsx |
 | `.l-leadership-section` | handle layout for specific leadership tree or chart nodes. | LeadershipSection.tsx |
 | `.l-scroll-y` | apply vertical scrolling to a container, mapping to `overflow-y-auto`. | SidebarLinks.tsx, app.tsx |
-| `.l-showcase-grid` | dictate the grid layout for technical showcases. | ArticlesSection.tsx, CareerSection.tsx, CaseStudies.tsx, ContactSection.tsx, Era.tsx, OpenSourceProjects.tsx, OpenSourceSection.tsx, ShowcaseSection.tsx, showcase.tsx |
+| `.l-showcase-grid` | dictate the grid layout for technical showcases. | ArticlesSection.tsx, CareerSection.tsx, ContactSection.tsx, Era.tsx, OpenSourceProjects.tsx, OpenSourceSection.tsx, ShowcaseSection.tsx |
 | `.l-showcase-layout` | dictate the grid layout for technical showcases. | ShowcaseDetail.tsx |
 
 ## _shell.sass
@@ -234,16 +234,25 @@
 
 | Class Path | Description | Files Using Tag |
 | :--- | :--- | :--- |
-| `.c-art-row + .c-art-row .home-article-entry` | *No description provided.* | ArticlesSection.tsx |
+| `.c-art-row + .c-art-row .home-article-entry` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
 | `.c-more-link` | *No description provided.* | MoreFooter.tsx |
 | `.c-more-link .l-scroll-y.l-scroll-home` | *No description provided.* | None |
-| `.home-article-copy` | *No description provided.* | ArticlesSection.tsx |
-| `.home-article-copy .c-art-row` | *No description provided.* | ArticlesSection.tsx |
-| `.home-article-entry` | *No description provided.* | ArticlesSection.tsx |
-| `.home-article-list` | *No description provided.* | ArticlesSection.tsx |
-| `.home-article-meta` | *No description provided.* | ArticlesSection.tsx |
-| `.home-article-tags` | *No description provided.* | ArticlesSection.tsx |
-| `.home-article-tags .tag` | *No description provided.* | ArticlesSection.tsx |
+| `.c-page-action` | *No description provided.* | EraDetail.tsx, LabDetail.tsx, ShowcaseDetail.tsx, case-study.tsx |
+| `.c-page-card` | *No description provided.* | Archive.tsx, CaseStudies.tsx, OpenSourceProjects.tsx, showcase.tsx |
+| `.c-page-card .tag-wrapper` | *No description provided.* | None |
+| `.c-page-card-grid` | *No description provided.* | OpenSourceProjects.tsx |
+| `.c-page-card-grid--two` | *No description provided.* | OpenSourceProjects.tsx |
+| `.c-page-card-list` | *No description provided.* | CaseStudies.tsx, showcase.tsx |
+| `.c-page-showcase-card` | *No description provided.* | CaseStudies.tsx, showcase.tsx |
+| `.c-page-showcase-outcome` | *No description provided.* | CaseStudies.tsx, showcase.tsx |
+| `.home-article-copy` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
+| `.home-article-copy .c-art-row` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
+| `.home-article-copy .home-article-description` | *No description provided.* | Articles.tsx |
+| `.home-article-entry` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
+| `.home-article-list` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
+| `.home-article-meta` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
+| `.home-article-tags` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
+| `.home-article-tags .tag` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
 | `.home-card-grid` | *No description provided.* | CareerSection.tsx, OpenSourceSection.tsx |
 | `.home-card-grid .c-art-row .card` | *No description provided.* | None |
 | `.home-card-grid .card` | *No description provided.* | CareerSection.tsx, OpenSourceSection.tsx |
@@ -256,9 +265,9 @@
 | `.home-content > .l-showcase-grid` | *No description provided.* | None |
 | `.home-open-source-grid` | *No description provided.* | OpenSourceSection.tsx |
 | `.home-open-source-grid .card` | *No description provided.* | OpenSourceSection.tsx |
-| `.home-preview-label` | *No description provided.* | ArticlesSection.tsx |
-| `.home-preview-label .home-article-entry` | *No description provided.* | ArticlesSection.tsx |
-| `.home-preview-label .home-article-meta` | *No description provided.* | ArticlesSection.tsx |
+| `.home-preview-label` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
+| `.home-preview-label .home-article-entry` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
+| `.home-preview-label .home-article-meta` | *No description provided.* | Articles.tsx, ArticlesSection.tsx |
 | `.home-section-heading` | *No description provided.* | ArticlesSection.tsx, CareerSection.tsx, OpenSourceSection.tsx, ShowcaseSection.tsx |
 | `.home-section-heading .home-section-title` | *No description provided.* | ArticlesSection.tsx, CareerSection.tsx, OpenSourceSection.tsx, ShowcaseSection.tsx |
 | `.home-section-title` | *No description provided.* | ArticlesSection.tsx, CareerSection.tsx, ContactSection.tsx, OpenSourceSection.tsx, ShowcaseSection.tsx |

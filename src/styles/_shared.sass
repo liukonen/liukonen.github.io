@@ -38,6 +38,7 @@ $font-mono: 'Cascadia Code', 'Cascadia Mono', monospace
 $font-default: 'Cascadia Code'
 
 $transition-primary: 0.15s cubic-bezier(0.16, 1, 0.3, 1)
+$transition-hover-lift: 0.682s cubic-bezier(0.16, 0.5, 0.4, 0.8)
 
 // RGBA Tints
 $alpha-text-main-05: #202020
@@ -257,7 +258,7 @@ $m2: 12px
   cursor: pointer
   display: flex
   flex-direction: column
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease
+  transition: transform $transition-hover-lift, border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease
   position: relative // Ensure the masked absolute element clips or positions correctly
   &::before
     content: ''
@@ -275,7 +276,7 @@ $m2: 12px
     -webkit-mask-size: cover
     mask-size: cover
   &:hover
-    transition: $transition-primary
+    transition: transform $transition-hover-lift, border-color $transition-primary, background-color $transition-primary, box-shadow $transition-primary
     transform: translateY(-4px)
     border-color: $alpha-gold-30
     background-color: color-mix($bg-surface, #fff 1%) 

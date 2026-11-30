@@ -1,8 +1,9 @@
 type BreadcrumbProps = {
   path: string
+  labels?: Readonly<Record<string, string>>
 }
 
-export default function Breadcrumb({ path }: Readonly<BreadcrumbProps>) {
+export default function Breadcrumb({ path, labels = {} }: Readonly<BreadcrumbProps>) {
   // Remove leading "#/" and split
   const parts = path.replace(/^#\//, "").split("/").filter(Boolean)
 
@@ -18,6 +19,7 @@ export default function Breadcrumb({ path }: Readonly<BreadcrumbProps>) {
 
       {parts.map((part, i) => {
         const isLast = i === parts.length - 1
+        const label = labels[part] ?? part
 
         return (
           <span key={i}>
@@ -25,9 +27,9 @@ export default function Breadcrumb({ path }: Readonly<BreadcrumbProps>) {
 
             {isLast ? (
               // Last item → NOT a link
-              <span className={"f-breadcrumb-active"}>{part}</span>
+              <span className={"f-breadcrumb-active"}>{label}</span>
             ) : (
-              <a href={buildPath(i)}>{part}</a>
+              <a href={buildPath(i)}>{label}</a>
             )}
           </span>
         )

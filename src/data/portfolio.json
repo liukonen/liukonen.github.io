@@ -559,51 +559,61 @@
   "archive": [
     {
       "id": "0_2",
+      "year": "2004",
       "title": "UWM - Reusablity with IFrames",
       "description": "My Softmore and early junior year personal site. Uses IFrames for reusability, and javascript dynamic content."
     },
     {
       "id": "0_3",
+      "year": "2005",
       "title": "UWM - Less noise",
       "description": "removed footer, and replaced with a header. Origionally supported pulling my Blog off blogger. MacOs inspired theme."
     },
     {
       "id": "0_4",
+      "year": "2005",
       "title": "UWM - last iteration",
       "description": "More tradtional attempt, with a template theme, but harder to maintain. Iframed limited to links page only."
     },
     {
       "id": "1_0_2020",
+      "year": "2020",
       "title": "V1",
       "description": "First iteration of the current site, built first with a template libary then with Vue 2.0 amd bootstrap. Content seperated in a JSON file and pulled"
     },
     {
       "id": "1_1_2021",
+      "year": "2021",
       "title": "V1.1",
       "description": "Changed elements of UI, and removed large background panels."
     },
     {
       "id": "2_0_2021",
+      "year": "2021",
       "title": "V2",
       "description": "Migrated to Vue3. Full redisign of the site, colors, and layout, including an optional video background."
     },
     {
       "id": "2_1_2023",
+      "year": "2023",
       "title": "V2.1",
       "description": "Full transition to a compiled based UI, Svelte"
     },
     {
       "id": "2_2_2024",
+      "year": "2024",
       "title": "2.2",
       "description": "Transition to a much darker theme, and migrated CSS to SASS."
     },
     {
       "id": "3_0_2025",
+      "year": "2025",
       "title": "V3",
       "description": "Full rewrite in Preact due to Svelete builds acting up and number of merges. New theme, and layout, with a focus on simplicity and readability."
     },
     {
       "id": "3_1_2025",
+      "year": "2025",
       "title": "V3.1",
       "description": "Added a glow effect and proper background for better readability."
     }

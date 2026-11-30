@@ -1,30 +1,15 @@
 import MoreFooter from "./MoreFooter"
-import LinkModal from "./LinkModal"
 import { useState, useEffect } from "preact/hooks"
-import { fetchDevArticles, DevArticle } from "../services/devToService"
-import useIsMobile from "../services/isMobile"
+import { fetchDevArticles, getWriteupSlug, DevArticle } from "../services/devToService"
 import ArrowRight from '~icons/bi/arrow-right'
 
 
 export default function ArticlesSection() {
   const [articles, setArticles] = useState<DevArticle[]>([])
-  const [modalArticleId, setModalArticleId] = useState<number | null>(null)
-  const [modalTitle, setModalTitle] = useState<string>('')
-  const [modalUrl, setModalUrl] = useState<string>('')
-  const isMobile = useIsMobile()
 
   useEffect(() => {
     fetchDevArticles("liukonen", 4).then(setArticles).catch(console.error)
   }, [])
-
-  const handleArticleClick = (e: MouseEvent, article: DevArticle) => {
-    if (!isMobile) {
-      e.preventDefault()
-      setModalArticleId(article.id)
-      setModalTitle(article.title)
-      setModalUrl(article.url)
-    }
-  }
 
   return (
     <section id="writeups" className="l-showcase-grid">
@@ -36,32 +21,17 @@ export default function ArticlesSection() {
         Technical spikes, systems research, and a look at what it takes to bring sandbox experiments and homelab architectures into production.
       </p>
       <div className="home-article-list">
-        {articles.map(article => <ArticleEntry key={article.id} article={article} onArticleClick={handleArticleClick} isMobile={isMobile} />)}
+        {articles.map(article => <ArticleEntry key={article.id} article={article} />)}
       </div>
       <MoreFooter path="#/writeups" label="View More Writeups" />
-      <LinkModal 
-        articleId={modalArticleId || undefined} 
-        onClose={() => {
-          setModalArticleId(null)
-          setModalUrl('')
-        }} 
-        title={modalTitle} 
-        url={modalUrl} 
-      />
     </section>
   )
 }
 
-const ArticleEntry = ({ article, onArticleClick, isMobile }: {
-  article: DevArticle
-  onArticleClick: (event: MouseEvent, article: DevArticle) => void
-  isMobile: boolean
-}) =>
+const ArticleEntry = ({ article }: { article: DevArticle }) =>
     <a
-      href={article.url}
+      href={`#/writeups/${getWriteupSlug(article)}`}
       className="c-art-row"
-      target={isMobile ? "_blank" : undefined}
-      onClick={(e) => onArticleClick(e, article)}
     >
     <div className="home-article-entry">
       <div className="home-article-copy">
@@ -74,7 +44,7 @@ const ArticleEntry = ({ article, onArticleClick, isMobile }: {
         <time dateTime={article.published_at}>
           {new Date(article.published_at).toLocaleDateString("en-US", { month: "short", day: "2-digit", year: "2-digit" })}
         </time>
-        <span className="home-preview-label">Preview <ArrowRight aria-hidden="true" /></span>
+        <span className="home-preview-label">Read writeup <ArrowRight aria-hidden="true" /></span>
       </div>
     </div>
      </a>
