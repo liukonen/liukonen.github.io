@@ -26,13 +26,22 @@ export default async function processMarkdownFile({
         ? "./public"
         : dirs[type].dest
 
-    const { svgName } = await renderMermaid(code, id, svgDir, cache)
+    const { svgName, animatedSvgName, animatedSvgPath } = await renderMermaid(
+      code,
+      id,
+      svgDir,
+      cache
+    )
+    const diagramName =
+      animatedSvgName && fs.existsSync(animatedSvgPath)
+        ? animatedSvgName
+        : svgName
 
     const rel =
       type === "about" || type === "footer"
-        ? `./${svgName}`
-        : `.${relpaths[type]}/${svgName}`
-    const imgHtml = `<img src="${rel}" alt="Architecture Diagram" style="cursor: zoom-in;" onclick="window.dispatchEvent(new CustomEvent('open-diagram', { detail: '${rel}' }))" />`;
+        ? `./${diagramName}`
+        : `.${relpaths[type]}/${diagramName}`
+    const imgHtml = `<img src="${rel}" alt="Animated data-flow diagram" style="cursor: zoom-in;" onclick="window.dispatchEvent(new CustomEvent('open-diagram', { detail: '${rel}' }))" />`;
     content = content.replace(m[0], imgHtml);
     //content = content.replace(m[0], `![Architecture Diagram](${rel})`)
   }
