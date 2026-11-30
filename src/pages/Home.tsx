@@ -8,6 +8,7 @@ import CareerSection from "../components/CareerSection"
 import OpenSourceSection from "../components/OpenSourceSection"
 import ArticlesSection from "../components/ArticlesSection"
 import ShowcaseSection from "../components/ShowcaseSection"
+import FeaturedCaseStudy from "../components/FeaturedCaseStudy"
 import ContactSection from "../components/ContactSection"
 import { consumeHomeSection } from "../services/homeNavigation"
 import { useEffect } from "preact/hooks"
@@ -40,6 +41,7 @@ export default function Home({ contactHash }: Readonly<{ contactHash?: string }>
         <span className="tag c-topic-tag c-topic-tag--concept">Architectural Concept / Role</span>
         <span className="tag c-topic-tag">Concrete Tech / Runtime</span>
       </div>
+      <FeaturedCaseStudy />
       <ShowcaseSection />
       <ArticlesSection />
       <OpenSourceSection repos={labs} />

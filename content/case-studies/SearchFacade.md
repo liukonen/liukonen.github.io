@@ -2,6 +2,7 @@
 title: SearchFacade - One contract. Two engines. Zero risk
 role: Senior Software Engineer / Solutions Architect
 impact: Cut delivery time by over 50% while eliminating rollout risk through instant, feature-flagged provider switching.
+diagramTitle: Regional search-provider routing with feature flags
 tech: DotNet, Angular, Selenium, Azure CICD
 glossary:
   Facade: Like a receptionist at a hotel. You talk to one person, and they handle everything behind the scenes.
@@ -15,9 +16,6 @@ glossary:
   Selenium: A robot that tests your website by clicking and typing like a real user.
   Angular Service: A reusable piece of logic shared across your app—like a utility worker behind the scenes.
 ---
-
-# SearchFacade 
-
 
 The original plan smelled… slow.
 

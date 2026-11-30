@@ -7,11 +7,11 @@ import profileJson from "../src/data/portfolio.json" with { type: "json" }
 
 const cache = loadCache()
 
+const caseStudies = await loadCaseStudies(cache)
 const showcaseItems = await loadShowcase(cache)
-await loadCaseStudies(cache)
 await loadSingles(cache)
 await processRepos(profileJson, cache)
-await buildManifest(showcaseItems)
+await buildManifest(showcaseItems, caseStudies)
 
 saveCache(cache)
 

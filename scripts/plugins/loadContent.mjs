@@ -20,10 +20,10 @@ const FILES = {
 
 Object.values(DIRS).forEach(d => ensureDir(d.dest))
 
-export async function loadShowcase(cache) {
+export function loadShowcase(cache) {
   const files = fs.readdirSync(DIRS.showcase.src).filter(f => f.endsWith(".md"))
 
-  const results = await Promise.all(
+  return Promise.all(
     files.map(file => {
       const id = file.replace(".md", "")
       return processMarkdownFile({
@@ -37,14 +37,12 @@ export async function loadShowcase(cache) {
       })
     })
   )
-
-  return results
 }
 
-export async function loadCaseStudies(cache) {
+export function loadCaseStudies(cache) {
   const files = fs.readdirSync(DIRS.studies.src).filter(f => f.endsWith(".md"))
 
-  await Promise.all(
+  return Promise.all(
     files.map(file => {
       const id = file.replace(".md", "")
       return processMarkdownFile({
@@ -60,17 +58,18 @@ export async function loadCaseStudies(cache) {
   )
 }
 
-export async function loadSingles(cache) {
-  for (const type of ["about", "footer"]) {
-    const { src, dest } = FILES[type]
-    await processMarkdownFile({
-      id: type,
-      type,
-      srcPath: src,
-      destPath: dest,
-      dirs: DIRS,
-      relpaths: RELPATHS,
-      cache
-    })
-  }
+export function loadSingles(cache) {
+  return Promise.all(
+    Object.entries(FILES).map(([type, { src, dest }]) =>
+      processMarkdownFile({
+        id: type,
+        type,
+        srcPath: src,
+        destPath: dest,
+        dirs: DIRS,
+        relpaths: RELPATHS,
+        cache
+      })
+    )
+  )
 }
