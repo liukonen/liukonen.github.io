@@ -19,20 +19,25 @@ export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<st
       <p>Utilities, legacy tools, and experiments focused on local-first execution, minimal dependencies, and systems craft.</p>
       <div className="home-open-source-grid">
         {Object.entries(repos).slice(0, 4).map(([id, project]) => (
-          <article className="card home-open-source-card" key={id}>
-            {project.image && (
-              <img
-                className="home-open-source-image"
-                src={`/archive/share/${project.image}`}
-                alt={`${project.title} preview`}
-                loading="lazy"
-              />
-            )}
-            <div className="home-open-source-copy">
-              <span className="home-card-meta">// PROJ_{id.toUpperCase()}</span>
-              <h3><a href={`#/OPEN_SOURCE_PROJECTS/${id}`}>{project.title}</a></h3>
-              <p>{project.description}</p>
-            </div>
+          <article
+            className={`card home-open-source-card${project.buttons?.some(button => button.type.toLowerCase() === 'website') ? ' home-open-source-card--try' : ''}`}
+            key={id}
+          >
+            <a href={`#/OPEN_SOURCE_PROJECTS/${id}`} className="home-open-source-card-main">
+              {project.image && (
+                <img
+                  className="home-open-source-image"
+                  src={`/archive/share/${project.image}`}
+                  alt={`${project.title} preview`}
+                  loading="lazy"
+                />
+              )}
+              <div className="home-open-source-copy">
+                <span className="home-card-meta">// PROJ_{id.toUpperCase()}</span>
+                <h3>{project.title}</h3>
+                <p>{project.description}</p>
+              </div>
+            </a>
             {project.buttons?.filter(button => button.type.toLowerCase() === 'website').map(button => (
               <a
                 key={button.url}
