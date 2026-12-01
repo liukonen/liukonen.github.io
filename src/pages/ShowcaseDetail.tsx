@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'preact/hooks';
+import Breadcrumb from '../components/Breadcrumb'
 
 type ShowcaseData = {
   title: string; impact: string; role: string; tech: string; content: string;
@@ -20,6 +21,7 @@ export default function ShowcaseDetail({ id }: Readonly<{ id: string }>) {
 
   return (
     <article className="showcase-view">
+      <Breadcrumb path={`#/TECH_SHOWCASE/${id}`} labels={{ TECH_SHOWCASE: 'Showcase', [id]: showcase.title }} />
       <header className="showcase-header">
         <h1>{showcase.title}</h1>
         <div>RESULT: {showcase.impact}</div>
