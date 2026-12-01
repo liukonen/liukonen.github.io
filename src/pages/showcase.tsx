@@ -7,8 +7,8 @@ import Tags from '../components/Tags'
 export default function Showcase() {
   return (
   <section>
-    <Breadcrumb path="#/showcase" />
-        <Header title='Showcase' subtitle="Larger projects I architected, managed, and led" />
+    <Breadcrumb path="#/TECH_SHOWCASE" labels={{ TECH_SHOWCASE: 'Showcase' }} />
+    <Header title='Showcase' subtitle="Larger projects I architected, managed, and led" />
     <div className="c-page-card-list">
     {Object.entries(showcaseData).map(([title, item]) => (
       <a key={item.id} href={`#/TECH_SHOWCASE/${item.id}`} className="c-page-card c-page-showcase-card">

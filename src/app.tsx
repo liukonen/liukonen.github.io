@@ -6,6 +6,7 @@ import isMobile from './services/isMobile'
 import UptimeModal from './components/UptimeModal'
 import {ImageModal} from './components/ImageModal'
 import { parseRoute } from './routes'
+import useArrowKeyNavigation from './services/useArrowKeyNavigation'
 
 const Home = lazy(() => import('./pages/Home'))
 const OpenSourceProjects = lazy(() => import('./pages/OpenSourceProjects'))
@@ -26,6 +27,10 @@ export default function App() {
   const [modalSrc, setModalSrc] = useState<string | null>(null)
   const { path, param } = parseRoute(route)
   const isContactRoute = path === 'CONTACT' && !param
+  useArrowKeyNavigation(
+    'main.l-scroll-y a[href], main.l-scroll-y button:not([disabled]), main.l-scroll-y input:not([type="hidden"]):not([disabled]), main.l-scroll-y textarea:not([disabled]), main.l-scroll-y select:not([disabled])',
+    !param
+  )
 
   const routes = {
     '/': Home,

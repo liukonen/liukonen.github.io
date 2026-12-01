@@ -13,7 +13,7 @@ export default function Breadcrumb({ path, labels = {} }: Readonly<BreadcrumbPro
   }
 
   return (
-    <div className="c-breadcrumb">
+    <nav className="c-breadcrumb" aria-label="Breadcrumb">
       {/* Root */}
       <a href="#/">~/Home</a>
 
@@ -34,6 +34,6 @@ export default function Breadcrumb({ path, labels = {} }: Readonly<BreadcrumbPro
           </span>
         )
       })}
-    </div>
+    </nav>
   )
 }

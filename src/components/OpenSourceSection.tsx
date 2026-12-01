@@ -1,7 +1,13 @@
 import MoreFooter from "./MoreFooter"
-import Tags from "./Tags"
 
-type Project = Readonly<{ title: string; description: string; tech: string[]; concepts?: string[] }>
+type Project = Readonly<{
+  title: string
+  description: string
+  image?: string
+  tech: string[]
+  concepts?: string[]
+  buttons?: { type: string; url: string }[]
+}>
 
 export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<string, Project> }>) {
   return (
@@ -11,14 +17,34 @@ export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<st
         <a href="https://github.com/liukonen" target="_blank" rel="noopener noreferrer">github.com/liukonen ↗</a>
       </div>
       <p>Utilities, legacy tools, and experiments focused on local-first execution, minimal dependencies, and systems craft.</p>
-      <div className="l-grid-2 home-card-grid home-open-source-grid">
+      <div className="home-open-source-grid">
         {Object.entries(repos).slice(0, 4).map(([id, project]) => (
-          <a key={id} href={`#/OPEN_SOURCE_PROJECTS/${id}`} className="card f-no-decor">
-            <span className="home-card-meta">// PROJ_{id.toUpperCase()}</span>
-            <h3>{project.title}</h3>
-            <p>{project.description}</p>
-            <Tags tags={project.tech.slice(0, 3)} concepts={project.concepts?.slice(0, 2)} />
-          </a>
+          <article className="card home-open-source-card" key={id}>
+            {project.image && (
+              <img
+                className="home-open-source-image"
+                src={`/archive/share/${project.image}`}
+                alt={`${project.title} preview`}
+                loading="lazy"
+              />
+            )}
+            <div className="home-open-source-copy">
+              <span className="home-card-meta">// PROJ_{id.toUpperCase()}</span>
+              <h3><a href={`#/OPEN_SOURCE_PROJECTS/${id}`}>{project.title}</a></h3>
+              <p>{project.description}</p>
+            </div>
+            {project.buttons?.filter(button => button.type.toLowerCase() === 'website').map(button => (
+              <a
+                key={button.url}
+                className="c-page-action home-open-source-try"
+                href={button.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Try it
+              </a>
+            ))}
+          </article>
         ))}
       </div>
       <MoreFooter path="#/open_source" label="View More Open Source Projects" />
