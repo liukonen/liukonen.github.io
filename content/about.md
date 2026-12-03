@@ -1,4 +1,4 @@
-### Hi, I’m Luke. I’m a software engineer and technical lead with 20 years of experience.
+# Hi, I’m Luke. I’m a software engineer and technical lead with 20 years of experience.
 
 I specialize in the "invisible" side of tech: the infrastructure, automation, and system design that make software stable and scalable. I’ve held senior roles across different tech stacks, but my goal is always the same: translate high-level business goals into a technical reality that actually works.
 

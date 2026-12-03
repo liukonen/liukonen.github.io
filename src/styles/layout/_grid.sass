@@ -3,8 +3,8 @@
 ///apply a CSS grid specifically optimized for article cards.
 .l-art-grid
   display: grid
-  gap: 30px
-  margin-top: 40px
+  gap: 1.875rem
+  margin-top: 2.5rem
 
 ///dictate the overall layout for the archive view.
 .l-archive
@@ -16,7 +16,7 @@
   p
     font-size: 0.9rem
     color: $brass-muted
-    margin-top: 8px
+    margin-top: 0.5rem
 
 ///generate 2-column and 3-column CSS grid layouts.
 .l-grid-2
@@ -53,7 +53,7 @@
   border-left: 2px solid var(--accent-color, #e5a93c) 
   padding-left: 0.75rem
   margin-left: -0.75rem
-  border-radius: 0 4px 4px 0
+  border-radius: 0 0.25rem 0.25rem 0
 
 ///enforce a standard margin constraint across the page.
 .l-default-margin
@@ -61,11 +61,11 @@
 
 ///dictate the grid layout for technical showcases.
 .l-showcase-grid
-  margin-bottom: 100px
+  margin-bottom: 6.25rem
 
 ///the primary layout wrapper for detail pages.
 .l-detail-view
-  max-width: 900px
+  max-width: 56.25rem
 
 ///handle the specific layout requirements for Era timeline views.
 .l-era-header
@@ -74,16 +74,16 @@
   .brand-box
     display: flex
     align-items: center
-    gap: 30px
-    margin-bottom: 40px
+    gap: 1.875rem
+    margin-bottom: 2.5rem
     /// handle company logo
     .company-logo-large
-      width: 80px
-      height: 80px
-      border-radius: 8px
+      width: 5rem
+      height: 5rem
+      border-radius: 0.5rem
       filter: grayscale(1) brightness(0.8)
       border: 1px solid rgba(255, 255, 255, 0.1)
-      padding: 10px
+      padding: 0.625rem
       background: #fff
       img
         display: block
@@ -101,7 +101,7 @@
 
 ///constrain description blocks within detail views.
 .l-description-container
-  margin-top: 20px
+  margin-top: 1.25rem
   max-width: 75ch
 
 
@@ -141,12 +141,12 @@
   &::-webkit-scrollbar-thumb
     transition: $transition-primary
     background: $alpha-gold-20 
-    border-radius: 10px    
+    border-radius: 0.625rem
   @media (max-width: $max-width-content)
     width: 100%
     height: auto          
     overflow-y: visible   
-    padding: 40px 30px
+    padding: 2.5rem 1.875rem
 
 ///handle the specific layout requirements for Era timeline views.
 .l-era
@@ -155,7 +155,7 @@
   margin-bottom: fluid(24, 45)
   @media (max-width: $max-width-content)
     flex-direction: column
-    gap: 10px
+    gap: 0.625rem
 
 ///handle the specific layout requirements for Era timeline views.
 .l-era-container
@@ -170,4 +170,4 @@
   align-items: start
   margin-top: 2rem
   @media (min-width: $max-width-content)
-    grid-template-columns: 320px 1fr
+    grid-template-columns: 20rem 1fr
