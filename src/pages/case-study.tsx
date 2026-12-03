@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'preact/hooks'
 import Breadcrumb from '../components/Breadcrumb'
+import ArrowLeftIcon from '~icons/bi/arrow-left'
 
 type StudyData = {
   title: string
@@ -15,7 +16,6 @@ export default function CaseStudy({ id }: Readonly<{ id: string }>) {
 
   useEffect(() => {
     fetch(`/case-studies/${id}.json`).then(r => r.json()).then(setStudy)
-    window.scrollTo(0, 0)
   }, [id])
 
   if (!study) return <p className="case-study-status" role="status">Loading case study…</p>
@@ -57,7 +57,10 @@ export default function CaseStudy({ id }: Readonly<{ id: string }>) {
       <section className="technical-body" dangerouslySetInnerHTML={{ __html: study.content }} />
 
       <footer className="study-footer">
-        <a href={`#/TECH_SHOWCASE/${id}`} className="c-page-action">Back to project summary</a>
+        <a href={`#/TECH_SHOWCASE/${id}`} className="c-page-action">
+          <ArrowLeftIcon aria-hidden="true" />
+          View project summary
+        </a>
       </footer>
     </article>
   )

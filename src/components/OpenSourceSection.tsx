@@ -1,4 +1,7 @@
 import MoreFooter from "./MoreFooter"
+import BoxArrowUpRightIcon from "~icons/bi/box-arrow-up-right"
+import Tags from "./Tags"
+import ResponsiveImage from "./ResponsiveImage"
 
 type Project = Readonly<{
   title: string
@@ -25,10 +28,13 @@ export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<st
           >
             <a href={`#/OPEN_SOURCE_PROJECTS/${id}`} className="home-open-source-card-main">
               {project.image && (
-                <img
-                  className="home-open-source-image"
+                <ResponsiveImage
+                  pictureClassName="home-open-source-image"
+                  className="home-open-source-image-content"
                   src={`/archive/share/${project.image}`}
                   alt={`${project.title} preview`}
+                  preset="card"
+                  sizes="(max-width: 680px) 92px, 128px"
                   loading="lazy"
                 />
               )}
@@ -36,6 +42,7 @@ export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<st
                 <span className="home-card-meta">// PROJ_{id.toUpperCase()}</span>
                 <h3>{project.title}</h3>
                 <p>{project.description}</p>
+                <Tags tags={project.tech.slice(0, 3)} concepts={project.concepts?.slice(0, 2)} />
               </div>
             </a>
             {project.buttons?.filter(button => button.type.toLowerCase() === 'website').map(button => (
@@ -47,12 +54,13 @@ export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<st
                 rel="noopener noreferrer"
               >
                 Try it
+                <BoxArrowUpRightIcon aria-hidden="true" />
               </a>
             ))}
           </article>
         ))}
       </div>
-      <MoreFooter path="#/open_source" label="View More Open Source Projects" />
+      <MoreFooter path="#/open_source" label="View more open source projects" />
     </section>
   )
 }

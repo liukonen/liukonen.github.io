@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from "preact/hooks"
+import EnvelopeIcon from "~icons/bi/envelope"
+import SendIcon from "~icons/bi/send"
 
 const emailAddress = "luke@liukonen.dev"
 const formEndpoint = "https://formspree.io/f/xnnewjvy"
@@ -75,6 +77,7 @@ export default function ContactSection({ contactHash }: Readonly<{ contactHash?:
             <p>I’m open to networking, collaboration, and general inquiries.</p>
           </div>
           <a className="c-contact-email-button" href={`mailto:${emailAddress}`} onClick={() => void copy(emailAddress, "Email address")}>
+            <EnvelopeIcon aria-hidden="true" />
             {emailAddress}
           </a>
         </div>
@@ -98,7 +101,8 @@ export default function ContactSection({ contactHash }: Readonly<{ contactHash?:
 
         <div className="c-contact-actions">
           <button type="submit" className="c-btn" disabled={status === "submitting"}>
-            {status === "submitting" ? "Sending…" : "Execute Send"}
+            <SendIcon aria-hidden="true" />
+            {status === "submitting" ? "Sending message…" : "Send message"}
           </button>
           <div className="c-contact-socials" aria-label="Social profiles">
             <a href="https://www.linkedin.com/in/lukeliukonen" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>

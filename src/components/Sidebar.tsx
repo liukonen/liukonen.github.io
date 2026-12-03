@@ -4,6 +4,7 @@ import Linkedin from '~icons/bi/linkedin'
 import { lazy, Suspense } from 'preact/compat'
 import useIsMobile from '../services/isMobile'
 import Activity from '~icons/bi/activity'
+import ResponsiveImage from './ResponsiveImage'
 
 export default function Sidebar({ currentRoute }: Readonly<{ currentRoute: string }>) {
   
@@ -14,7 +15,7 @@ export default function Sidebar({ currentRoute }: Readonly<{ currentRoute: strin
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">Liukonen.dev</div>
-      <img src="/profile_image.webp" alt="Luke Liukonen" className="sidebar-avatar" fetchpriority="high" loading="eager" />
+      <ResponsiveImage src="/profile_image.png" alt="Luke Liukonen" preset="avatar" pictureClassName="sidebar-avatar" fetchpriority="high" loading="eager" />
       
       <div className="l-hero-intro">
         <h1 className="sidebar-title">Luke Liukonen</h1>

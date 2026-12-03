@@ -27,7 +27,7 @@ export default function CareerSection({ eras }: Readonly<{ eras: Era[] }>) {
           </a>
         ))}
       </div>
-      <MoreFooter path="#/career" label="View More Career History" />
+      <MoreFooter path="#/career" label="View more career history" />
     </section>
   )
 }

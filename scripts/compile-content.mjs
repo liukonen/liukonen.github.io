@@ -12,6 +12,7 @@ const showcaseItems = await loadShowcase(cache)
 await loadSingles(cache)
 await processRepos(profileJson, cache)
 await buildManifest(showcaseItems, caseStudies)
+await import("./compile-images.mjs")
 
 saveCache(cache)
 
