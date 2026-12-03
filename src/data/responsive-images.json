@@ -1,0 +1,849 @@
+{
+  "version": 1,
+  "images": {
+    "/profile_image.png": {
+      "width": 1024,
+      "height": 1024,
+      "presets": {
+        "avatar": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/profile_image-160.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/profile_image-320.avif"
+            },
+            {
+              "width": 640,
+              "src": "/optimized/profile_image-640.avif"
+            },
+            {
+              "width": 1024,
+              "src": "/optimized/profile_image-1024.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/profile_image-160.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/profile_image-320.webp"
+            },
+            {
+              "width": 640,
+              "src": "/optimized/profile_image-640.webp"
+            },
+            {
+              "width": 1024,
+              "src": "/optimized/profile_image-1024.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/200/NM.webp": {
+      "width": 200,
+      "height": 200,
+      "presets": {
+        "logo": {
+          "avif": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/200/NM-80.avif"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/200/NM-120.avif"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/200/NM-160.avif"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/200/NM-200.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/200/NM-80.webp"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/200/NM-120.webp"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/200/NM-160.webp"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/200/NM-200.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/200/brady.webp": {
+      "width": 205,
+      "height": 200,
+      "presets": {
+        "logo": {
+          "avif": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/200/brady-80.avif"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/200/brady-120.avif"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/200/brady-160.avif"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/200/brady-200.avif"
+            },
+            {
+              "width": 205,
+              "src": "/optimized/archive/share/img/200/brady-205.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/200/brady-80.webp"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/200/brady-120.webp"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/200/brady-160.webp"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/200/brady-200.webp"
+            },
+            {
+              "width": 205,
+              "src": "/optimized/archive/share/img/200/brady-205.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/200/777.webp": {
+      "width": 200,
+      "height": 200,
+      "presets": {
+        "logo": {
+          "avif": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/200/777-80.avif"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/200/777-120.avif"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/200/777-160.avif"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/200/777-200.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/200/777-80.webp"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/200/777-120.webp"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/200/777-160.webp"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/200/777-200.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/200/Blue7-t.webp": {
+      "width": 200,
+      "height": 200,
+      "presets": {
+        "logo": {
+          "avif": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/200/Blue7-t-80.avif"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/200/Blue7-t-120.avif"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/200/Blue7-t-160.avif"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/200/Blue7-t-200.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/200/Blue7-t-80.webp"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/200/Blue7-t-120.webp"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/200/Blue7-t-160.webp"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/200/Blue7-t-200.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/combo.jpg": {
+      "width": 1024,
+      "height": 1024,
+      "presets": {
+        "logo": {
+          "avif": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/combo-80.avif"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/combo-120.avif"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/combo-160.avif"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/combo-200.avif"
+            },
+            {
+              "width": 1024,
+              "src": "/optimized/archive/share/img/combo-1024.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 80,
+              "src": "/optimized/archive/share/img/combo-80.webp"
+            },
+            {
+              "width": 120,
+              "src": "/optimized/archive/share/img/combo-120.webp"
+            },
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/combo-160.webp"
+            },
+            {
+              "width": 200,
+              "src": "/optimized/archive/share/img/combo-200.webp"
+            },
+            {
+              "width": 1024,
+              "src": "/optimized/archive/share/img/combo-1024.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/htmledit.webp": {
+      "width": 378,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/htmledit-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/htmledit-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/htmledit-320.avif"
+            },
+            {
+              "width": 378,
+              "src": "/optimized/archive/share/img/card/htmledit-378.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/htmledit-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/htmledit-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/htmledit-320.webp"
+            },
+            {
+              "width": 378,
+              "src": "/optimized/archive/share/img/card/htmledit-378.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/weatherwallpaper.webp": {
+      "width": 444,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/weatherwallpaper-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/weatherwallpaper-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/weatherwallpaper-320.avif"
+            },
+            {
+              "width": 444,
+              "src": "/optimized/archive/share/img/card/weatherwallpaper-444.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/weatherwallpaper-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/weatherwallpaper-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/weatherwallpaper-320.webp"
+            },
+            {
+              "width": 444,
+              "src": "/optimized/archive/share/img/card/weatherwallpaper-444.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/ttm.webp": {
+      "width": 418,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/ttm-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/ttm-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/ttm-320.avif"
+            },
+            {
+              "width": 418,
+              "src": "/optimized/archive/share/img/card/ttm-418.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/ttm-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/ttm-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/ttm-320.webp"
+            },
+            {
+              "width": 418,
+              "src": "/optimized/archive/share/img/card/ttm-418.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/chat.webp": {
+      "width": 455,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/chat-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/chat-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/chat-320.avif"
+            },
+            {
+              "width": 455,
+              "src": "/optimized/archive/share/img/card/chat-455.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/chat-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/chat-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/chat-320.webp"
+            },
+            {
+              "width": 455,
+              "src": "/optimized/archive/share/img/card/chat-455.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/flagfairway.webp": {
+      "width": 418,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/flagfairway-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/flagfairway-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/flagfairway-320.avif"
+            },
+            {
+              "width": 418,
+              "src": "/optimized/archive/share/img/card/flagfairway-418.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/flagfairway-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/flagfairway-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/flagfairway-320.webp"
+            },
+            {
+              "width": 418,
+              "src": "/optimized/archive/share/img/card/flagfairway-418.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/cp.webp": {
+      "width": 219,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/cp-160.avif"
+            },
+            {
+              "width": 219,
+              "src": "/optimized/archive/share/img/card/cp-219.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/cp-160.webp"
+            },
+            {
+              "width": 219,
+              "src": "/optimized/archive/share/img/card/cp-219.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/weather.webp": {
+      "width": 444,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/weather-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/weather-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/weather-320.avif"
+            },
+            {
+              "width": 444,
+              "src": "/optimized/archive/share/img/card/weather-444.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/weather-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/weather-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/weather-320.webp"
+            },
+            {
+              "width": 444,
+              "src": "/optimized/archive/share/img/card/weather-444.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/dchanger.webp": {
+      "width": 399,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/dchanger-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/dchanger-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/dchanger-320.avif"
+            },
+            {
+              "width": 399,
+              "src": "/optimized/archive/share/img/card/dchanger-399.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/dchanger-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/dchanger-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/dchanger-320.webp"
+            },
+            {
+              "width": 399,
+              "src": "/optimized/archive/share/img/card/dchanger-399.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/podcast.webp": {
+      "width": 444,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/podcast-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/podcast-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/podcast-320.avif"
+            },
+            {
+              "width": 444,
+              "src": "/optimized/archive/share/img/card/podcast-444.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/podcast-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/podcast-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/podcast-320.webp"
+            },
+            {
+              "width": 444,
+              "src": "/optimized/archive/share/img/card/podcast-444.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/cmd.webp": {
+      "width": 488,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/cmd-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/cmd-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/cmd-320.avif"
+            },
+            {
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/cmd-480.avif"
+            },
+            {
+              "width": 488,
+              "src": "/optimized/archive/share/img/card/cmd-488.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/cmd-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/cmd-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/cmd-320.webp"
+            },
+            {
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/cmd-480.webp"
+            },
+            {
+              "width": 488,
+              "src": "/optimized/archive/share/img/card/cmd-488.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/clip.webp": {
+      "width": 375,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/clip-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/clip-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/clip-320.avif"
+            },
+            {
+              "width": 375,
+              "src": "/optimized/archive/share/img/card/clip-375.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/clip-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/clip-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/clip-320.webp"
+            },
+            {
+              "width": 375,
+              "src": "/optimized/archive/share/img/card/clip-375.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/winfrost.webp": {
+      "width": 375,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/winfrost-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/winfrost-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/winfrost-320.avif"
+            },
+            {
+              "width": 375,
+              "src": "/optimized/archive/share/img/card/winfrost-375.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/winfrost-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/winfrost-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/winfrost-320.webp"
+            },
+            {
+              "width": 375,
+              "src": "/optimized/archive/share/img/card/winfrost-375.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/timeserver.webp": {
+      "width": 375,
+      "height": 200,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/timeserver-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/timeserver-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/timeserver-320.avif"
+            },
+            {
+              "width": 375,
+              "src": "/optimized/archive/share/img/card/timeserver-375.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/timeserver-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/timeserver-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/timeserver-320.webp"
+            },
+            {
+              "width": 375,
+              "src": "/optimized/archive/share/img/card/timeserver-375.webp"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

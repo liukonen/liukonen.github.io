@@ -44,7 +44,7 @@ export default function FeaturedCaseStudy() {
           </figure>
         )}
       </a>
-      <MoreFooter path="#/CASE_STUDIES" label="View More Case Studies" />
+      <MoreFooter path="#/CASE_STUDIES" label="View more case studies" />
     </section>
   )
 }

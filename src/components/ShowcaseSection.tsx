@@ -26,7 +26,7 @@ export default function ShowcaseSection() {
           </a>
         ))}
       </div>
-      <MoreFooter path="#/showcase" label="View More Showcase Projects" />
+      <MoreFooter path="#/showcase" label="View more showcase projects" />
     </section>
   )
 }

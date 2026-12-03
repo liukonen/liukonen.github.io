@@ -2,6 +2,8 @@ import { h } from "preact"
 import portfolioData from "../data/portfolio.json"
 import Breadcrumb from "../components/Breadcrumb"
 import Tags from "../components/Tags"
+import ArrowLeftIcon from "~icons/bi/arrow-left"
+import ResponsiveImage from "../components/ResponsiveImage"
 
 export default function EraDetail({ id }: Readonly<{ id: string }>) {
   const era = portfolioData.eras.find(e => e.id === id)
@@ -15,11 +17,12 @@ export default function EraDetail({ id }: Readonly<{ id: string }>) {
 
         <header className="l-era-header">
           <div className="brand-box">
-            <img
+            <ResponsiveImage
               src={era.logoUrl}
               alt={era.company}
-              className="company-logo-large"
-              onError={e => (e.currentTarget.style.display = "none")}
+              preset="logo"
+              pictureClassName="company-logo-large"
+              onError={event => ((event.currentTarget as HTMLImageElement).style.display = "none")}
             />
             <div>
               <h1>
@@ -66,8 +69,9 @@ export default function EraDetail({ id }: Readonly<{ id: string }>) {
         </section>
 
         <footer>
-          <button onClick={() => window.history.back()} className="c-btn c-page-action">
-            RETURN_TO_TIMELINE
+          <button type="button" onClick={() => window.history.back()} className="c-btn c-page-action">
+            <ArrowLeftIcon aria-hidden="true" />
+            Return to timeline
           </button>
         </footer>
       </div>

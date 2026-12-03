@@ -23,7 +23,7 @@ export default function ArticlesSection() {
       <div className="home-article-list">
         {articles.map(article => <ArticleEntry key={article.id} article={article} />)}
       </div>
-      <MoreFooter path="#/writeups" label="View More Writeups" />
+      <MoreFooter path="#/writeups" label="View more writeups" />
     </section>
   )
 }

@@ -3,6 +3,9 @@ import portfolioData from '../data/portfolio.json'
 import Tags from '../components/Tags'
 import Breadcrumb from '../components/Breadcrumb'
 import { useState, useEffect } from 'preact/hooks'
+import ArrowLeftIcon from '~icons/bi/arrow-left'
+import ResponsiveImage from '../components/ResponsiveImage'
+import ProjectActions from '../components/ProjectActions'
 type Project = {
   repo: string
   title: string
@@ -20,7 +23,6 @@ export default function LabDetail({ id }: Readonly<{ id: string }>) {
   useEffect(() => {
     if (!project) return
     fetch(`/open-source/${project.repo}.json`).then(r => r.json()).then(setProjectData)
-    window.scrollTo(0, 0)
   }, [project])
   if (!project) return <div>Project Not Found</div>
   if (!projectData) return <div>// DECRYPTING_TECHNICAL_LOGS...</div>
@@ -35,19 +37,7 @@ export default function LabDetail({ id }: Readonly<{ id: string }>) {
           {project.title}
         </h1>
         {project.buttons && project.buttons.length > 0 && (
-          <div className="project-actions tag-wrapper" >
-            {project.buttons.map((btn) => (
-              <a 
-                key={btn.type}
-                href={btn.url} 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="action-link"
-              >
-                <span className="action-prefix">//</span> {btn.type.toLowerCase() === 'website' ? 'Try it' : btn.type.toUpperCase()}
-              </a>
-            ))}
-          </div>
+          <ProjectActions actions={project.buttons} projectTitle={project.title} className="project-actions" />
         )}
 
         <div className="f-mt-1">
@@ -57,7 +47,12 @@ export default function LabDetail({ id }: Readonly<{ id: string }>) {
 
       {project.image && (
         <figure className="lab-detail-image">
-          <img src={`/archive/share/${project.image}`} alt={`${project.title} preview`} />
+          <ResponsiveImage
+            src={`/archive/share/${project.image}`}
+            alt={`${project.title} preview`}
+            preset="card"
+            sizes="(max-width: 760px) 100vw, 760px"
+          />
         </figure>
       )}
 
@@ -68,11 +63,13 @@ export default function LabDetail({ id }: Readonly<{ id: string }>) {
         <section className="technical-body c-prose-container" dangerouslySetInnerHTML={{ __html: projectData.content }} />
       </section>
 
-      <button 
+      <button
+        type="button"
         className="c-btn c-page-action mt-60px"
         onClick={() => window.location.hash = '#/OPEN_SOURCE_PROJECTS'}
       >
-        ← RETURN_TO_LAB
+        <ArrowLeftIcon aria-hidden="true" />
+        View projects
       </button>
     </div>
   )

@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'preact/hooks';
 import Breadcrumb from '../components/Breadcrumb'
+import ArrowRightIcon from '~icons/bi/arrow-right'
 
 type ShowcaseData = {
   title: string; impact: string; role: string; tech: string; content: string;
@@ -14,7 +15,6 @@ export default function ShowcaseDetail({ id }: Readonly<{ id: string }>) {
       .then((r) => r.json())
       .then(setShowcase)
       .catch((err) => console.error("Failed to load project data:", err));
-    window.scrollTo(0, 0);
   }, [id]);
 
   if (!showcase) return <div>// DECRYPTING_PROJECT_DATA...</div>;
@@ -62,8 +62,9 @@ export default function ShowcaseDetail({ id }: Readonly<{ id: string }>) {
 
           <section>
             {showcase.hasCaseStudy && (
-              <button className="c-btn c-page-action" onClick={() => window.location.hash = `#/CASE_STUDIES/${id}`}>
-                READ_CASE_STUDY
+              <button type="button" className="c-btn c-page-action" onClick={() => window.location.hash = `#/CASE_STUDIES/${id}`}>
+                Read case study
+                <ArrowRightIcon aria-hidden="true" />
               </button>
             )}
           </section>

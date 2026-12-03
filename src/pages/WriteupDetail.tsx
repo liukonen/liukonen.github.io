@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks'
 import Breadcrumb from '../components/Breadcrumb'
 import Tags from '../components/Tags'
+import ArrowLeftIcon from '~icons/bi/arrow-left'
 import {
   fetchDevArticle,
   getDevArticleIdFromWriteupSlug,
@@ -77,7 +78,10 @@ export default function WriteupDetail({ id }: Readonly<{ id: string }>) {
       ) : article ? (
         <>
           <div className="c-writeup-toolbar">
-            <a href="#/writeups" className="c-page-action">← ALL WRITEUPS</a>
+            <a href="#/writeups" className="c-page-action">
+              <ArrowLeftIcon aria-hidden="true" />
+              Browse writeups
+            </a>
           </div>
 
           <header className="c-writeup-header">
@@ -122,7 +126,10 @@ export default function WriteupDetail({ id }: Readonly<{ id: string }>) {
         <div className="c-writeup-not-found">
           <h1>Writeup not found</h1>
           <p>This article may have been removed or its link may be invalid.</p>
-          <a href="#/writeups" className="c-page-action">BACK TO WRITEUPS</a>
+          <a href="#/writeups" className="c-page-action">
+            <ArrowLeftIcon aria-hidden="true" />
+            Browse writeups
+          </a>
         </div>
       )}
     </section>
