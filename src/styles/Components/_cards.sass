@@ -4,7 +4,7 @@
   display: block
   align-items: center
   gap: $m3
-  padding: 12px 0
+  padding: 0.75rem 0
   text-decoration: none
   border-bottom: 1px solid $border-subtle
   color: $text-muted
@@ -19,7 +19,7 @@
   @include bg-none
   border: none
   cursor: pointer
-  padding: 4px
+  padding: 0.25rem
   display: inline-flex
   align-items: center
   justify-content: center
@@ -36,12 +36,12 @@
       transform: translateX(-50%)
       background: #141416
       color: $text-main
-      font-size: 10px
+      font-size: 0.625rem
       letter-spacing: 0.05em
       white-space: nowrap
-      padding: 6px 10px
+      padding: 0.375rem 0.625rem
       border: 1px solid rgba($border-subtle, 0.8)
-      border-radius: 4px
+      border-radius: 0.25rem
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4)
       z-index: 50
       pointer-events: none
@@ -85,13 +85,13 @@ button.c-hud-status
     bottom: 150%
     left: 50%
     transform: translateX(-50%) translateY(10px)
-    width: 260px
-    padding: 12px
+    width: 16.25rem
+    padding: 0.75rem
     background-color: $bg-modal
     color: #eee
     font-size: 0.85rem
     line-height: 1.4
-    border-radius: 6px
+    border-radius: 0.375rem
     border: 1px solid $border-dark
     box-shadow: 0 8px 24px rgba(0,0,0,0.5)
     opacity: 0
@@ -158,6 +158,11 @@ a.c-archive-link[href^="#"]
     &:focus-visible::after
       animation: internal-link-sheen var(--sheen-duration) cubic-bezier(0.16, 0.5, 0.4, 0.8)
 
+  @media (prefers-reduced-motion: reduce)
+    &:hover::after,
+    &:focus-visible::after
+      animation: none
+
 a.home-showcase-card,
 a.home-featured-study-card,
 a.card[href^="#"],
@@ -185,12 +190,12 @@ a.c-more-link[href^="#"]
 /// align multiple `.c-meta-item` elements horizontally.
 .c-meta-strip
   display: grid
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr))
-  gap: 20px
-  padding: 25px
+  grid-template-columns: repeat(auto-fit, minmax(9.375rem, 1fr))
+  gap: 1.25rem
+  padding: 1.5625rem
   background: $bg-surface
   border: 1px solid $border-subtle
-  border-radius: 4px
+  border-radius: 0.25rem
 
   /// format individual pieces of metadata.
   .c-meta-item
@@ -200,7 +205,7 @@ a.c-more-link[href^="#"]
       font-weight: $fw600
       font-size: 0.6rem
       color: $brass-muted
-      margin-bottom: 5px
+      margin-bottom: 0.3125rem
     span
       font-weight: $fw600
       font-size: 0.9rem
@@ -218,7 +223,7 @@ a.c-more-link[href^="#"]
     color: $gold-accent
     font-size: $font-size-nano
     border-bottom: 1px solid $gold-accent
-    padding-bottom: 6px
+    padding-bottom: 0.375rem
     margin-bottom: 1rem
     text-transform: uppercase
     letter-spacing: 0.05em
@@ -228,7 +233,7 @@ a.c-more-link[href^="#"]
     tr
       @include d-flex()
       @include flex-col
-      padding: 12px 0
+      padding: 0.75rem 0
       border-bottom: 1px solid $bg-surface
       &:first-child
         padding-top: 0
@@ -238,11 +243,11 @@ a.c-more-link[href^="#"]
       padding: 0
       &:first-child
         color: $gold-accent
-        font-size: 10px
+        font-size: 0.625rem
         font-weight: $fw700
         text-transform: uppercase
         letter-spacing: 0.05em
-        margin-bottom: 4px
+        margin-bottom: 0.25rem
       &:last-child
         color: $text-main
         font-size: $font-size-meta
@@ -262,5 +267,5 @@ a.c-more-link[href^="#"]
       color: $gold-accent
   /// Breadcrumb Seperator
   .sep
-    margin: 0 10px
+    margin: 0 0.625rem
     opacity: 0.5

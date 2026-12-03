@@ -87,7 +87,7 @@ function parseSassFile(filePath) {
  */
 async function buildUsageMap() {
   const codeFiles = await glob(CODE_GLOBS);
-  const usageMap = {};
+  const usageMap = Object.create(null);
 
   for (const file of codeFiles) {
     const content = await fs.promises.readFile(file, 'utf8');

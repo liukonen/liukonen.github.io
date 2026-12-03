@@ -65,7 +65,7 @@ export default function LabDetail({ id }: Readonly<{ id: string }>) {
 
       <button
         type="button"
-        className="c-btn c-page-action mt-60px"
+        className="c-btn c-page-action mt-detail-action"
         onClick={() => window.location.hash = '#/OPEN_SOURCE_PROJECTS'}
       >
         <ArrowLeftIcon aria-hidden="true" />

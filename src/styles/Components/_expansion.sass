@@ -16,25 +16,13 @@
     transform: rotate(180deg)
     color: $gold-accent
 
-/// explicitly set the font size to 0.9 units.
+/// explicitly set the font size to 0.9rem.
 .fs-09
   font-size: 0.9rem !important
 
-/// apply exact pixel-based margin-top values.
-.mt-8px
-  margin-top: 8px !important
-
-///  apply exact pixel-based margin-top values.
-.mt-60px
-  margin-top: 60px !important
-
-/// apply exact pixel-based margin-top values.
-.mt-15px
-  margin-top: $m3 !important
-
-/// apply exact pixel-based margin-top values.
-.mt-5px
-  margin-top: 5px !important
+/// add separation above the lab detail return action.
+.mt-detail-action
+  margin-top: 3.75rem !important
 
 ///apply a muted color block.
 .clr-muted
@@ -75,7 +63,7 @@
 /// internal utility classes to handle flexbox behaviors, wrapping, and scrolling within specific modal nodes.
 .modal-cell-fill
   flex: 1 !important
-  min-width: 0px !important
+  min-width: 0 !important
 
 /// internal utility classes to handle flexbox behaviors, wrapping, and scrolling within specific modal nodes.
 .modal-no-shrink
@@ -85,14 +73,14 @@
 .modal-scroll-y
   flex: 1 !important
   overflow-y: auto !important
-  min-height: 0px !important
+  min-height: 0 !important
   -webkit-overflow-scrolling: touch !important
 
 ///internal utility classes to handle flexbox behaviors, wrapping, and scrolling within specific modal nodes.
 .modal-txt-wrap
   white-space: normal !important
   word-break: break-word !important
-  margin: 0 0 4px 0 !important
+  margin: 0 0 0.25rem 0 !important
   line-height: 1.4 !important
 
 /// strip standard element decorations.
@@ -104,7 +92,7 @@
   display: flex !important
   align-items: flex-start !important
   justify-content: space-between !important
-  gap: 16px !important
+  gap: 1rem !important
 
 ///internal utility classes to handle flexbox behaviors, wrapping, and scrolling within specific modal nodes.
 .modal-pane-frame-max
