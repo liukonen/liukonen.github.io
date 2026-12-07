@@ -281,45 +281,53 @@
         }
       }
     },
-    "/archive/share/img/card/htmledit.webp": {
-      "width": 378,
+    "/archive/share/img/card/LineWrangler.webp": {
+      "width": 488,
       "height": 250,
       "presets": {
         "card": {
           "avif": [
             {
               "width": 160,
-              "src": "/optimized/archive/share/img/card/htmledit-160.avif"
+              "src": "/optimized/archive/share/img/card/LineWrangler-160.avif"
             },
             {
               "width": 240,
-              "src": "/optimized/archive/share/img/card/htmledit-240.avif"
+              "src": "/optimized/archive/share/img/card/LineWrangler-240.avif"
             },
             {
               "width": 320,
-              "src": "/optimized/archive/share/img/card/htmledit-320.avif"
+              "src": "/optimized/archive/share/img/card/LineWrangler-320.avif"
             },
             {
-              "width": 378,
-              "src": "/optimized/archive/share/img/card/htmledit-378.avif"
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/LineWrangler-480.avif"
+            },
+            {
+              "width": 488,
+              "src": "/optimized/archive/share/img/card/LineWrangler-488.avif"
             }
           ],
           "webp": [
             {
               "width": 160,
-              "src": "/optimized/archive/share/img/card/htmledit-160.webp"
+              "src": "/optimized/archive/share/img/card/LineWrangler-160.webp"
             },
             {
               "width": 240,
-              "src": "/optimized/archive/share/img/card/htmledit-240.webp"
+              "src": "/optimized/archive/share/img/card/LineWrangler-240.webp"
             },
             {
               "width": 320,
-              "src": "/optimized/archive/share/img/card/htmledit-320.webp"
+              "src": "/optimized/archive/share/img/card/LineWrangler-320.webp"
             },
             {
-              "width": 378,
-              "src": "/optimized/archive/share/img/card/htmledit-378.webp"
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/LineWrangler-480.webp"
+            },
+            {
+              "width": 488,
+              "src": "/optimized/archive/share/img/card/LineWrangler-488.webp"
             }
           ]
         }
@@ -369,89 +377,165 @@
         }
       }
     },
-    "/archive/share/img/card/ttm.webp": {
-      "width": 418,
-      "height": 250,
+    "/archive/share/img/card/ttm_2026.webp": {
+      "width": 508,
+      "height": 283,
       "presets": {
         "card": {
           "avif": [
             {
               "width": 160,
-              "src": "/optimized/archive/share/img/card/ttm-160.avif"
+              "src": "/optimized/archive/share/img/card/ttm_2026-160.avif"
             },
             {
               "width": 240,
-              "src": "/optimized/archive/share/img/card/ttm-240.avif"
+              "src": "/optimized/archive/share/img/card/ttm_2026-240.avif"
             },
             {
               "width": 320,
-              "src": "/optimized/archive/share/img/card/ttm-320.avif"
+              "src": "/optimized/archive/share/img/card/ttm_2026-320.avif"
             },
             {
-              "width": 418,
-              "src": "/optimized/archive/share/img/card/ttm-418.avif"
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/ttm_2026-480.avif"
+            },
+            {
+              "width": 508,
+              "src": "/optimized/archive/share/img/card/ttm_2026-508.avif"
             }
           ],
           "webp": [
             {
               "width": 160,
-              "src": "/optimized/archive/share/img/card/ttm-160.webp"
+              "src": "/optimized/archive/share/img/card/ttm_2026-160.webp"
             },
             {
               "width": 240,
-              "src": "/optimized/archive/share/img/card/ttm-240.webp"
+              "src": "/optimized/archive/share/img/card/ttm_2026-240.webp"
             },
             {
               "width": 320,
-              "src": "/optimized/archive/share/img/card/ttm-320.webp"
+              "src": "/optimized/archive/share/img/card/ttm_2026-320.webp"
             },
             {
-              "width": 418,
-              "src": "/optimized/archive/share/img/card/ttm-418.webp"
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/ttm_2026-480.webp"
+            },
+            {
+              "width": 508,
+              "src": "/optimized/archive/share/img/card/ttm_2026-508.webp"
             }
           ]
         }
       }
     },
-    "/archive/share/img/card/chat.webp": {
-      "width": 455,
-      "height": 250,
+    "/archive/share/img/card/chat_2026.webp": {
+      "width": 586,
+      "height": 298,
       "presets": {
         "card": {
           "avif": [
             {
               "width": 160,
-              "src": "/optimized/archive/share/img/card/chat-160.avif"
+              "src": "/optimized/archive/share/img/card/chat_2026-160.avif"
             },
             {
               "width": 240,
-              "src": "/optimized/archive/share/img/card/chat-240.avif"
+              "src": "/optimized/archive/share/img/card/chat_2026-240.avif"
             },
             {
               "width": 320,
-              "src": "/optimized/archive/share/img/card/chat-320.avif"
+              "src": "/optimized/archive/share/img/card/chat_2026-320.avif"
             },
             {
-              "width": 455,
-              "src": "/optimized/archive/share/img/card/chat-455.avif"
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/chat_2026-480.avif"
+            },
+            {
+              "width": 586,
+              "src": "/optimized/archive/share/img/card/chat_2026-586.avif"
             }
           ],
           "webp": [
             {
               "width": 160,
-              "src": "/optimized/archive/share/img/card/chat-160.webp"
+              "src": "/optimized/archive/share/img/card/chat_2026-160.webp"
             },
             {
               "width": 240,
-              "src": "/optimized/archive/share/img/card/chat-240.webp"
+              "src": "/optimized/archive/share/img/card/chat_2026-240.webp"
             },
             {
               "width": 320,
-              "src": "/optimized/archive/share/img/card/chat-320.webp"
+              "src": "/optimized/archive/share/img/card/chat_2026-320.webp"
             },
             {
-              "width": 455,
-              "src": "/optimized/archive/share/img/card/chat-455.webp"
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/chat_2026-480.webp"
+            },
+            {
+              "width": 586,
+              "src": "/optimized/archive/share/img/card/chat_2026-586.webp"
+            }
+          ]
+        }
+      }
+    },
+    "/archive/share/img/card/htmledit_2026.webp": {
+      "width": 651,
+      "height": 364,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-320.avif"
+            },
+            {
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-480.avif"
+            },
+            {
+              "width": 640,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-640.avif"
+            },
+            {
+              "width": 651,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-651.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-320.webp"
+            },
+            {
+              "width": 480,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-480.webp"
+            },
+            {
+              "width": 640,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-640.webp"
+            },
+            {
+              "width": 651,
+              "src": "/optimized/archive/share/img/card/htmledit_2026-651.webp"
             }
           ]
         }
