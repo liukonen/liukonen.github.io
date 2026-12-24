@@ -1,14 +1,22 @@
 import { useEffect, useRef } from 'preact/hooks'
 import * as THREE from 'three'
+import NewYearCelebration from './NewYearCelebration'
 
 /**
  * Animated 3D Christmas tree rendered with Three.js + custom GLSL shaders.
  * A procedural tree grows from the bottom up along a spiralling garland of
- * lights, then a gold star pops in, snow falls and the tree slowly rotates.
+ * lights, then a gold star pops in, and the tree slowly rotates.
  * Mounted only on desktop in the left sidebar (see Sidebar.tsx).
+ *
+ * On Dec 31st and Jan 1st (per the visitor's clock) fireworks burst around
+ * the tree and a "Happy New Year" message is shown.
  */
 export default function ChristmasTree() {
   const stageRef = useRef<HTMLDivElement | null>(null)
+  const showNewYear = (() => {
+    const now = new Date()
+    return (now.getMonth() === 11 && now.getDate() === 31) || (now.getMonth() === 0 && now.getDate() === 1)
+  })()
 
   useEffect(() => {
     const container = stageRef.current
@@ -471,13 +479,6 @@ export default function ChristmasTree() {
     )
     addGlow(star.position, 2.6, 0xffae23, 7.97)
 
-    // Warm sparkles on the base around the tree.
-    for (let i = 0; i < 620; i++) {
-      const distance = random() ** 0.6 * 2.75
-      const position = polar(TAU * random(), distance, random() * 0.055)
-      const size = 0.018 + random() * 0.038
-      addGlow(position, size, i % 4 ? 0xffcd70 : 0xffe1a3, random() * 0.55)
-    }
 
     // ---------- Glow points (lights, sparks, sparkles) ----------
 
@@ -540,51 +541,7 @@ export default function ChristmasTree() {
     })
     tree.add(new THREE.Points(glowGeometry, glowMaterial))
 
-    // ---------- Snowfall ----------
 
-    const flakes = Array.from({ length: 1150 }, () => ({
-      x: random() * 30 - 15,
-      y: random() * 16,
-      z: random() * 17 - 11,
-      speed: random(),
-    }))
-
-    const flakePositions = new THREE.Float32BufferAttribute(new Float32Array(flakes.length * 3), 3)
-    const snowGeometry = new THREE.BufferGeometry()
-    snowGeometry.setAttribute('position', flakePositions)
-
-    const snow = new THREE.Points(
-      snowGeometry,
-      new THREE.ShaderMaterial({
-        transparent: true,
-        depthWrite: false,
-        uniforms: { px: glowMaterial.uniforms.pixels },
-        vertexShader: `
-          uniform float px;
-          varying float opacity;
-
-          void main() {
-            vec4 v = modelViewMatrix * vec4(position, 1.0);
-            gl_Position = projectionMatrix * v;
-
-            // Each flake gets a size and brightness from its z position.
-            float s = fract(sin(position.z * 23.4) * 725.3);
-            gl_PointSize = max(1.0, px * (0.022 + 0.067 * s * s) / -v.z);
-            opacity = (0.36 + 0.51 * s) * smoothstep(0.0, 0.36, position.y);
-          }
-        `,
-        fragmentShader: `
-          varying float opacity;
-
-          void main() {
-            float d = length(gl_PointCoord - 0.5) * 2.0;
-            gl_FragColor = vec4(0.87, 0.94, 1.0, opacity * (1.0 - smoothstep(0.08, 1.0, d)));
-          }
-        `,
-      })
-    )
-    snow.frustumCulled = false
-    //scene.add(snow)
 
     // ---------- Controls: drag to spin the tree ----------
 
@@ -639,13 +596,6 @@ export default function ChristmasTree() {
       glowMaterial.uniforms.clock.value = time
       glowMaterial.uniforms.pixels.value = canvas.height * 1.54
 
-      flakes.forEach(({ x, y, z, speed }, i) => {
-        const sway = 0.32 * sin(time * 0.68 + i)
-        const fallen = (y + time * (0.35 + 0.62 * speed)) % 16
-        flakePositions.setXYZ(i, x + sway, 12 - fallen, z)
-      })
-      flakePositions.needsUpdate = true
-
       renderer.render(scene, camera)
     }
 
@@ -695,7 +645,11 @@ export default function ChristmasTree() {
 
   return (
     <div className="c-christmas-tree" aria-hidden="true">
-      <div className="c-christmas-tree-stage" ref={stageRef} />
+      {showNewYear ? (
+        <NewYearCelebration />
+      ) : (
+        <div className="c-christmas-tree-stage" ref={stageRef} />
+      )}
     </div>
   )
 }
