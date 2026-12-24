@@ -1,0 +1,26 @@
+@use '../shared' as *
+
+/// Animated 3D Christmas tree rendered with Three.js in the left sidebar.
+/// Only rendered on desktop and hidden below the desktop breakpoint.
+.c-christmas-tree
+  position: relative
+  margin: 1.25rem auto 0
+  width: min(15rem, 100%)
+  height: 15rem
+  @media (max-width: $max-width-content)
+    display: none
+
+/// Host element for the Three.js canvas — fills the tree container
+.c-christmas-tree-stage
+  width: 100%
+  height: 100%
+
+/// The Three.js canvas (drag to spin)
+.c-christmas-tree canvas
+  display: block
+  width: 100%
+  height: 100%
+  cursor: grab
+  touch-action: pan-y
+  &:active
+    cursor: grabbing
