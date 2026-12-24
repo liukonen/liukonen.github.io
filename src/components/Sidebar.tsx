@@ -3,6 +3,7 @@ import Github from '~icons/bi/github'
 import Linkedin from '~icons/bi/linkedin'
 import { lazy, Suspense } from 'preact/compat'
 import useIsMobile from '../services/isMobile'
+import ChristmasTree from '../components/ChristmasTree'
 import Activity from '~icons/bi/activity'
 import ResponsiveImage from './ResponsiveImage'
 
@@ -15,14 +16,14 @@ export default function Sidebar({ currentRoute }: Readonly<{ currentRoute: strin
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">Liukonen.dev</div>
-      <ResponsiveImage src="/profile_image.png" alt="Luke Liukonen" preset="avatar" pictureClassName="sidebar-avatar" fetchpriority="high" loading="eager" />
-      
+      {/* <ResponsiveImage src="/profile_image.png" alt="Luke Liukonen" preset="avatar" pictureClassName="sidebar-avatar" fetchpriority="high" loading="eager" />
+       */}
       <div className="l-hero-intro">
         <h1 className="sidebar-title">Luke Liukonen</h1>
         <p className="sidebar-subtitle">Senior Full Stack Software Engineer</p>
         <p className="sidebar-focus">Technical Lead · AI Strategy · Infrastructure</p>
       </div>
-
+      <ChristmasTree></ChristmasTree>
       {!isMobileDevice && (
       <Suspense fallback={null}>
         <SidebarLinks currentRoute={currentRoute} />

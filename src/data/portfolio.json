@@ -380,60 +380,6 @@
       "repo": "cloudy-pie",
       "branch": "main"
     },
-    "Simple_Weather_Tray": {
-      "title": "Simple Weather Tray",
-      "description": "lightweight weather tray app for Mac, Linux, and Windows",
-      "long_description": "The app is a weather tool that runs on Mac, Linux, and PC and is based on weatherwallpaper. The code is compiled using GTK and allows the user to change the engine behind it. The idea for this app goes back to the developer's college days when they disliked the adware and spyware associated with Weathebug.",
-      "image": "img/card/weather.webp",
-      "buttons": [
-        {
-          "type": "Release",
-          "url": "https://github.com/liukonen/SimpleWeatherTray/releases"
-        },
-        {
-          "type": "Source",
-          "url": "https://github.com/liukonen/SimpleWeatherTray"
-        }
-      ],
-      "tech": [
-        "REST API's",
-        ".Net Standard",
-        ".Net Core",
-        "GTK#",
-        "Cross Platform Development and Testing"
-      ],
-      "repo": "SimpleWeatherTray",
-      "branch": "main"
-    },
-    "Desert_Changer": {
-      "title": "Desert Changer",
-      "description": "Time based wallpaper changer for Windows",
-      "long_description": "For Windows, This app changes your wallpaper throughout the day without the need for external calls, similar to Mac OS Mojave.",
-      "image": "img/card/dchanger.webp",
-      "buttons": [
-        {
-          "type": "Release",
-          "url": "https://github.com/liukonen/DesertChanger/releases"
-        },
-        {
-          "type": "Source",
-          "url": "https://github.com/liukonen/DesertChanger"
-        }
-      ],
-      "tech": [
-        "Cryptography",
-        "notification objects",
-        "win-form objects",
-        "dialog menus",
-        "CSV parsing",
-        "GeoLocation objects",
-        "Linq",
-        "event handlers",
-        "mutex"
-      ],
-      "repo": "DesertChanger",
-      "branch": "master"
-    },
     "PodLoad": {
       "title": "PodLoad",
       "description": "Rss Feed based podcast downloader",

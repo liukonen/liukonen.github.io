@@ -198,56 +198,6 @@
             ]
         },
         {
-            "Title": "Simple Weather Tray",
-            "SubTitle": "Something simple to tell you the weather, on nearly any desktop enviroment",
-            "Description": "This idea goes way back to my college days. I liked weathebug, but did not like the adware and spyware it was littered with. App is now compiled using GTK, so it runs on Mac, Linux and PC! Code for this is based on weatherwallpaper, and the engine behind can be changed just like weatherwallpaper.",
-            "image": "share/img/card/weather.webp",
-            "buttons": [
-                {
-                    "type": "Release",
-                    "url": "https://github.com/liukonen/SimpleWeatherTray/releases"
-                },
-                {
-                    "type": "Source",
-                    "url": "https://github.com/liukonen/SimpleWeatherTray"
-                }
-            ],
-            "tags": [
-                "REST API's",
-                ".Net Standard",
-                ".Net Core",
-                "GTK#",
-                "Cross Platform Development and Testing"
-            ]
-        },
-        {
-            "Title": "Desert Changer",
-            "SubTitle": "Different wallpaper for different times of day",
-            "Description": "Simmilar to Weather Wallpaper, only without the need of external calls, this app will change your wallpaper throughout the day like Mac OS Mojave +.",
-            "image": "share/img/card/dchanger.webp",
-            "buttons": [
-                {
-                    "type": "Release",
-                    "url": "https://github.com/liukonen/DesertChanger/releases"
-                },
-                {
-                    "type": "Source",
-                    "url": "https://github.com/liukonen/DesertChanger"
-                }
-            ],
-            "tags": [
-                "Cryptography",
-                "notification objects",
-                "win-form objects",
-                "dialog menus",
-                "CSV parsing",
-                "GeoLocation objects",
-                "Linq",
-                "event handlers",
-                "mutex"
-            ]
-        },
-        {
             "Title": "PodLoad",
             "SubTitle": "Download your favorite audio or video podcasts through RSS",
             "Description": "written when RSS was still a major thing. I still pull video and audio podcasts using this app. App was more recently rewritten to support the .net core framework and has been confirmed to work on linux. ",

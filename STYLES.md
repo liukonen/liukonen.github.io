@@ -35,6 +35,14 @@
 | `.c-meta-strip .c-meta-item` | format individual pieces of metadata. | EraDetail.tsx |
 | `.tooltip-trigger` | attach hover interactions for glossary tooltips. | None |
 
+## _christmas-tree.sass
+
+| Class Path | Description | Files Using Tag |
+| :--- | :--- | :--- |
+| `.c-christmas-tree` | Animated 3D Christmas tree rendered with Three.js in the left sidebar. Only rendered on desktop and hidden below the desktop breakpoint. | ChristmasTree.tsx |
+| `.c-christmas-tree canvas` | The Three.js canvas (drag to spin) | ChristmasTree.tsx |
+| `.c-christmas-tree-stage` | Host element for the Three.js canvas — fills the tree container | ChristmasTree.tsx |
+
 ## _elements.sass
 
 | Class Path | Description | Files Using Tag |
@@ -147,7 +155,7 @@
 
 | Class Path | Description | Files Using Tag |
 | :--- | :--- | :--- |
-| `.sidebar` | manage the specific styling, layout, and list structure of the global sidebar. | NavBarLinks.tsx, Sidebar.tsx, SidebarLinks.tsx |
+| `.sidebar` | manage the specific styling, layout, and list structure of the global sidebar. | ChristmasTree.tsx, NavBarLinks.tsx, Sidebar.tsx, SidebarLinks.tsx |
 | `.sidebar-avatar` | manage the specific styling, layout, and list structure of the global sidebar. | Sidebar.tsx |
 | `.sidebar-focus` | *No description provided.* | Sidebar.tsx |
 | `.sidebar-logo` | manage the specific styling, layout, and list structure of the global sidebar. | Sidebar.tsx |

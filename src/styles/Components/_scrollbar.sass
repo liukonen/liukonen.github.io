@@ -10,6 +10,12 @@
   top: 0
   padding: fluid(28, 48) fluid(24, 44)
   border-right: 1px solid $alpha-gold-05
+  overflow-y: auto
+  &::-webkit-scrollbar
+    width: 4px
+  &::-webkit-scrollbar-thumb
+    background: $alpha-gold-20
+    border-radius: 0.625rem
   @media (max-width: $max-width-content)
     width: 100%
     height: auto          
