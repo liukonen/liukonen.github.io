@@ -31,7 +31,7 @@
     "three": "^0.188.0",
     "typescript": "7.1.2",
     "unplugin-icons": "^24.0.1",
-    "vite": "8.4.5"
+    "vite": "8.4.6"
   },
   "devDependencies": {
     "@fontsource/cascadia-code": "^6.0.0",
