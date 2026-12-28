@@ -186,7 +186,11 @@
       "long_description": "LineWrangler is a small VS Code extension and a local MCP server. It helps you transform text in the editor: clean up lists, cut and append text around delimiters, trim lines, change case, clean XML namespaces, and encode/decode Base64 and URL strings. The same transform code powers the sidebar, command palette, editor context menu, and MCP tools.",
       "buttons": [
         {
-          "type": "Release", 
+          "type": "site",
+          "url": "https://liukonen.dev/LineWrangler"
+        },
+        {
+          "type": "ext", 
           "url": "https://marketplace.visualstudio.com/items?itemName=LukeLiukonen.linewrangler"
       }, 
       {
@@ -213,8 +217,12 @@
       "image": "img/card/weatherwallpaper.webp",
       "buttons": [
         {
-          "type": "Release",
-          "url": "https://github.com/liukonen/WeatherWallpaper/releases"
+          "type": "site",
+          "url": "https://liukonen.dev/WeatherWallpaper"
+        },
+        {
+          "type": "choco",
+          "url": "https://community.chocolatey.org/packages/weatherwallpaper"
         },
         {
           "type": "Source",
@@ -295,6 +303,38 @@
       "concepts": ["REST APIs", "CI/CD"],
       "repo": "RiverScriptBackend",
       "branch": "Main"
+    },
+    "WinFrost": {
+      "title": "WinFrost",
+      "description": "a simple site-specific browser generator and browser",
+      "long_description": "WinFrost is a web application that aims to provide users with the ability to access web pages as full-blown apps. The project was born out of a desire to see web pages become more like applications. Unfortunately, other projects like Mozilla Prism have been discontinued, leaving a void in the market. While Chrome has its own solution through shortcuts, that feature is also going away. WinFrost is inspired by Pepperment's Ice SSB app and is currently only available for Windows. Due to its dependence on Nuget updates, the project is not released as a standalone application, and developers are encouraged to compile the latest version themselves.",
+      "image": "img/card/winfrost.webp",
+      "buttons": [
+        {
+          "type": "site",
+          "url": "https://liukonen.dev/WinFrost"
+        },
+        {
+          "type": "choco",
+          "url": "https://community.chocolatey.org/packages/winfrost.portable"
+        },
+        {
+          "type": "Source",
+          "url": "https://github.com/liukonen/WinFrost"
+        }
+      ],
+      "tech": [
+        "Managed Extensibility Framework",
+        "Common Interfaces",
+        "HTTP request / response",
+        "configuration management",
+        "nuget",
+        "HTML parsing",
+        "GeckFX .net controls",
+        "CEFSharp .net controls"
+      ],
+      "repo": "WinFrost",
+      "branch": "main"
     },
     "Html_Text_Editor": {
       "title": "HTML Text Editor",
@@ -453,30 +493,6 @@
       ],
       "repo": "Clipboard-",
       "branch": "master"
-    },
-    "WinFrost": {
-      "title": "WinFrost",
-      "description": "a simple site-specific browser generator and browser",
-      "long_description": "WinFrost is a web application that aims to provide users with the ability to access web pages as full-blown apps. The project was born out of a desire to see web pages become more like applications. Unfortunately, other projects like Mozilla Prism have been discontinued, leaving a void in the market. While Chrome has its own solution through shortcuts, that feature is also going away. WinFrost is inspired by Pepperment's Ice SSB app and is currently only available for Windows. Due to its dependence on Nuget updates, the project is not released as a standalone application, and developers are encouraged to compile the latest version themselves.",
-      "image": "img/card/winfrost.webp",
-      "buttons": [
-        {
-          "type": "Source",
-          "url": "https://github.com/liukonen/WinFrost"
-        }
-      ],
-      "tech": [
-        "Managed Extensibility Framework",
-        "Common Interfaces",
-        "HTTP request / response",
-        "configuration management",
-        "nuget",
-        "HTML parsing",
-        "GeckFX .net controls",
-        "CEFSharp .net controls"
-      ],
-      "repo": "WinFrost",
-      "branch": "main"
     },
     "gpsdApi": {
       "title": "Gpsd API",

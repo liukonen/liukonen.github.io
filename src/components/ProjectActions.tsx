@@ -1,6 +1,8 @@
 import BoxArrowUpRightIcon from "~icons/bi/box-arrow-up-right"
 import DownloadIcon from "~icons/bi/download"
 import GithubIcon from "~icons/bi/github"
+import MSIcon from "~icons/bi/microsoft"
+import ChocoIcon from "~icons/bi/box-seam"
 
 type ProjectAction = Readonly<{ type: string; url: string }>
 
@@ -18,6 +20,12 @@ function getActionDetails(type: string) {
       return { label: "View source", Icon: GithubIcon }
     case "release":
       return { label: "View releases", Icon: DownloadIcon }
+    case "ext":
+      return { label: "Marketplace", Icon: MSIcon }
+    case "site":
+      return { label: "Visit Site", Icon: BoxArrowUpRightIcon}
+    case "choco":
+      return { label: "Visit Chocolatey", Icon: ChocoIcon}
     default:
       return { label: `View ${type.toLowerCase()}`, Icon: BoxArrowUpRightIcon }
   }
