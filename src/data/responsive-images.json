@@ -481,6 +481,50 @@
         }
       }
     },
+    "/archive/share/img/card/winfrost.webp": {
+      "width": 375,
+      "height": 250,
+      "presets": {
+        "card": {
+          "avif": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/winfrost-160.avif"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/winfrost-240.avif"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/winfrost-320.avif"
+            },
+            {
+              "width": 375,
+              "src": "/optimized/archive/share/img/card/winfrost-375.avif"
+            }
+          ],
+          "webp": [
+            {
+              "width": 160,
+              "src": "/optimized/archive/share/img/card/winfrost-160.webp"
+            },
+            {
+              "width": 240,
+              "src": "/optimized/archive/share/img/card/winfrost-240.webp"
+            },
+            {
+              "width": 320,
+              "src": "/optimized/archive/share/img/card/winfrost-320.webp"
+            },
+            {
+              "width": 375,
+              "src": "/optimized/archive/share/img/card/winfrost-375.webp"
+            }
+          ]
+        }
+      }
+    },
     "/archive/share/img/card/htmledit_2026.webp": {
       "width": 651,
       "height": 364,
@@ -748,50 +792,6 @@
             {
               "width": 375,
               "src": "/optimized/archive/share/img/card/clip-375.webp"
-            }
-          ]
-        }
-      }
-    },
-    "/archive/share/img/card/winfrost.webp": {
-      "width": 375,
-      "height": 250,
-      "presets": {
-        "card": {
-          "avif": [
-            {
-              "width": 160,
-              "src": "/optimized/archive/share/img/card/winfrost-160.avif"
-            },
-            {
-              "width": 240,
-              "src": "/optimized/archive/share/img/card/winfrost-240.avif"
-            },
-            {
-              "width": 320,
-              "src": "/optimized/archive/share/img/card/winfrost-320.avif"
-            },
-            {
-              "width": 375,
-              "src": "/optimized/archive/share/img/card/winfrost-375.avif"
-            }
-          ],
-          "webp": [
-            {
-              "width": 160,
-              "src": "/optimized/archive/share/img/card/winfrost-160.webp"
-            },
-            {
-              "width": 240,
-              "src": "/optimized/archive/share/img/card/winfrost-240.webp"
-            },
-            {
-              "width": 320,
-              "src": "/optimized/archive/share/img/card/winfrost-320.webp"
-            },
-            {
-              "width": 375,
-              "src": "/optimized/archive/share/img/card/winfrost-375.webp"
             }
           ]
         }

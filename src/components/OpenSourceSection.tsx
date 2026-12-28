@@ -1,5 +1,6 @@
 import MoreFooter from "./MoreFooter"
 import BoxArrowUpRightIcon from "~icons/bi/box-arrow-up-right"
+import MSIcon from "~icons/bi/microsoft"
 import Tags from "./Tags"
 import ResponsiveImage from "./ResponsiveImage"
 
@@ -12,6 +13,14 @@ type Project = Readonly<{
   buttons?: { type: string; url: string }[]
 }>
 
+const BUTTONS = {
+  website: { label: "Try it", Icon: BoxArrowUpRightIcon },
+  site: { label: "Visit Site", Icon: BoxArrowUpRightIcon },
+} as const
+
+
+
+
 export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<string, Project> }>) {
   return (
     <section id="featured-labs" className="l-showcase-grid">
@@ -21,7 +30,7 @@ export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<st
       </div>
       <p>Utilities, legacy tools, and experiments focused on local-first execution, minimal dependencies, and systems craft.</p>
       <div className="home-open-source-grid">
-        {Object.entries(repos).slice(0, 4).map(([id, project]) => (
+        {Object.entries(repos).slice(0, 5).map(([id, project]) => (
           <article
             className={`card home-open-source-card${project.buttons?.some(button => button.type.toLowerCase() === 'website') ? ' home-open-source-card--try' : ''}`}
             key={id}
@@ -45,18 +54,24 @@ export default function OpenSourceSection({ repos }: Readonly<{ repos: Record<st
                 <Tags tags={project.tech.slice(0, 3)} concepts={project.concepts?.slice(0, 2)} />
               </div>
             </a>
-            {project.buttons?.filter(button => button.type.toLowerCase() === 'website').map(button => (
-              <a
-                key={button.url}
-                className="c-page-action home-open-source-try"
-                href={button.url}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Try it
-                <BoxArrowUpRightIcon aria-hidden="true" />
-              </a>
-            ))}
+{project.buttons?.map((button) => {
+  const cfg = BUTTONS[button.type.toLowerCase() as keyof typeof BUTTONS]
+  if (!cfg) return null
+
+  const Icon = cfg.Icon
+  return (
+    <a
+      key={button.url}
+      className="c-page-action home-open-source-try"
+      href={button.url}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      {cfg.label}
+      <Icon aria-hidden="true" />
+    </a>
+  )
+})}
           </article>
         ))}
       </div>

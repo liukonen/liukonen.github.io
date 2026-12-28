@@ -42,6 +42,9 @@
 | `.c-christmas-tree` | Animated 3D Christmas tree rendered with Three.js in the left sidebar. Only rendered on desktop and hidden below the desktop breakpoint. | ChristmasTree.tsx |
 | `.c-christmas-tree canvas` | The Three.js canvas (drag to spin) | ChristmasTree.tsx |
 | `.c-christmas-tree-stage` | Host element for the Three.js canvas — fills the tree container | ChristmasTree.tsx |
+| `.c-new-year-canvas` | Canvas mount for the New Year Three.js scene | NewYearCelebration.tsx |
+| `.c-new-year-message` | Message shown over the New Year celebration canvas | NewYearCelebration.tsx |
+| `.c-new-year-overlay` | New Year celebration overlay — shown on Dec 31st / Jan 1st | NewYearCelebration.tsx |
 
 ## _elements.sass
 
